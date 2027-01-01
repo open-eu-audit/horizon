@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101091687",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:29:41Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4700233.5,
+    "sum_partner_allocations_eur": 4700233.5,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 12,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-RIA grant 101091687 (MatCHMaker — Open data and industry driven environment for multiphase and multiscale Materials Characterization and Modelling combining physics and data-based approaches, coordinated by COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES) reproduce an exact arithmetic match: the maximum EU grant ceiling of €4,700,233.50 equals the exact sum of net EU allocations across all 12 listed partner row(s) (€4,700,233.50, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101091687, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 12-partner European research project working on open data and industry driven environment for multiphase and multiscale Materials Characterization and Modelling combining physics and data-based approaches.",
+    "whats_the_issue": "No discrepancy: all 12 listed partner allocations match the €4.70 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101091687/en",
+      "title": "CORDIS Official Project Fact Sheet — MatCHMaker (101091687)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

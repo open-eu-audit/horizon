@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101065060",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 176276.16,
+    "sum_partner_allocations_eur": 70398.72,
+    "allocation_gap_eur": 105877.44,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "grant_amendment_or_unused_ceiling",
+    "confidence": "medium",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Postdoctoral Fellowship 101065060 (NanoSep, 2023-02-01 to 2025-01-31) list a maximum EU grant ceiling of €176,276.16, while the 2 listed partner rows—CNRS (€70,398.72) and Université Grenoble Alpes (Associated Partner, €0.00)—sum to €70,398.72, reproducing an exact allocation gap of €105,877.44 (60.06%). Live CORDIS reporting confirms the project is now closed with Period 1 reporting and 4 peer-reviewed papers published. Public researcher records confirm fellow Dr. Simon Gravelle became a permanent CNRS research scientist at LIPhy (Université Grenoble Alpes). Under MSCA unit-cost rules, a 60.06% reduction in beneficiary allocation is consistent with a shortened fellowship duration upon taking a permanent post or a host-budget amendment, while leaving the original 24-month ceiling in the CORDIS header; however, CORDIS does not publish the exact amendment or person-month settlement. Figures represent ceilings, not confirmed final cash paid.",
+    "limitations": "CORDIS does not disclose the MSCA grant amendment annex, exact fellowship person-months claimed, or final cash reimbursement settled with CNRS to confirm the exact €105,877.44 difference."
+  },
+  "plain_english": {
+    "what_is_this": "Physics and chemistry fellowship simulating ultra-thin filtration membranes to separate liquid mixtures using far less energy than boiling.",
+    "whats_the_issue": "The maximum EU grant ceiling is €176,276, while the listed host institution shows €70,399—leaving €105,877 (60.1%) unassigned.",
+    "why_might_that_happen": "The project closed normally with published papers, and the fellow took a permanent French research post. Public records do not publish the budget update confirming how many fellowship months were actually used."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101065060/en",
+      "title": "CORDIS Official Project Fact Sheet — NanoSep (101065060)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101065060/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — NanoSep (101065060)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://simongravelle.github.io/news/2024-mdcourse.html",
+      "title": "Simon Gravelle Official Researcher Page (LIPhy / CNRS)",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

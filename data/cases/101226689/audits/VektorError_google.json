@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101226689",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:29:41Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1649676.6,
+    "sum_partner_allocations_eur": 1649676.6,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 14,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-DN grant 101226689 (TESTAMENT — Testamentary practices in the periphery of the ius commune tradition: freedom and oppression (c. 1420-1620), coordinated by KATHOLIEKE UNIVERSITEIT LEUVEN) reproduce an exact arithmetic match: the maximum EU grant ceiling of €1,649,676.60 equals the exact sum of net EU allocations across all 14 listed partner row(s) (€1,649,676.60, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2026-03-01 to 2030-02-28) with no termination flag. The partner table includes 9 Associated Partner row(s) at €0 EU contribution (typically nationally or self-funded), with all remaining partner allocations reconciling exactly to the headline ceiling. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101226689, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 14-partner European research training network studying testamentary practices in the periphery of the ius commune tradition: freedom and oppression (c. 1420-1620).",
+    "whats_the_issue": "No discrepancy: all 14 listed partner allocations match the €1.65 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. It includes 9 nationally or self-funded partner(s) listed at €0 EU funding. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101226689/en",
+      "title": "CORDIS Official Project Fact Sheet — TESTAMENT (101226689)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

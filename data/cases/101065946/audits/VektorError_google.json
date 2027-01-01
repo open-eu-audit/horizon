@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101065946",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 183600.96,
+    "sum_partner_allocations_eur": 183600.96,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101065946 (ROC3Risks — Economic and Financial Impacts from Rapid-Onset Compound and Cascading Climate related Risks, coordinated by WIRTSCHAFTSUNIVERSITAT WIEN, scheduled 2024-01-01 to 2025-12-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€183,600.96) and the sum of allocations across all 3 partner row(s) (€183,600.96, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 5 May 2025. The official CORDIS Periodic Report explicitly states that the fellowship ended early because the researcher took up a new position at the European Commission's Joint Research Centre (JRC). Crucially, €183,600.96 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (5 May 2025) and qualitative Periodic Report explanation for grant 101065946, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying economic and Financial Impacts from Rapid-Onset Compound and Cascading Climate related Risks.",
+    "whats_the_issue": "All 3 partner allocations match the €183,601 EU ceiling to the cent, but the grant was officially terminated early on 5 May 2025.",
+    "why_might_that_happen": "The official EU report states the fellowship ended early because the researcher took up a new role at the European Commission's Joint Research Centre. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101065946/en",
+      "title": "CORDIS Official Project Fact Sheet — ROC3Risks (101065946)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101065946/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — ROC3Risks (101065946)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

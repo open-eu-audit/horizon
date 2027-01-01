@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101103827",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:01Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 199440.96,
+    "sum_partner_allocations_eur": 199440.96,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101103827 (GSPTexp — Model Reduction for Complex Systems with Exponential Nonlinearity via Geometric Singular Perturbation Theory, coordinated by TECHNISCHE UNIVERSITAET WIEN, scheduled 2024-04-02 to 2026-04-01) reproduce an exact arithmetic match between the maximum EU grant ceiling (€199,440.96) and the sum of allocations across all 3 partner row(s) (€199,440.96, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 31 December 2024. The official CORDIS Periodic Report explicitly states that the fellowship was terminated early after roughly 9 months because the fellow accepted a permanent academic position. Crucially, €199,440.96 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (31 December 2024) and qualitative Periodic Report explanation for grant 101103827, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying model Reduction for Complex Systems with Exponential Nonlinearity via Geometric Singular Perturbation Theory.",
+    "whats_the_issue": "All 3 partner allocations match the €199,441 EU ceiling to the cent, but the grant was officially terminated early on 31 December 2024.",
+    "why_might_that_happen": "The official EU report confirms the fellowship ended after nine months because the researcher accepted a permanent university position. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101103827/en",
+      "title": "CORDIS Official Project Fact Sheet — GSPTexp (101103827)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101103827/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — GSPTexp (101103827)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

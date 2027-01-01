@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101082007",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:48:18Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 39000000.0,
+    "sum_partner_allocations_eur": 39000000.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 26,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-RIA grant 101082007 (SALTO — reuSable strAtegic space Launcher Technologies & Operations, coordinated by ARIANEGROUP SAS) reproduce an exact arithmetic match: the maximum EU grant ceiling of €39,000,000.00 equals the exact sum of net EU allocations across all 26 listed partner row(s) (€39,000,000.00, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2022-12-01 to 2026-12-31) with no termination flag. The partner table includes 1 ended participation entry/entries, with all remaining partner allocations reconciling exactly to the headline ceiling. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101082007, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 26-partner space project led by ArianeGroup testing vertical takeoff, recovery, and re-flight technologies for a reusable European rocket first stage.",
+    "whats_the_issue": "No discrepancy: all 26 listed partner allocations match the €39.00 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. 1 partner row(s) ended participation without creating an arithmetic gap. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101082007/en",
+      "title": "CORDIS Official Project Fact Sheet — SALTO (101082007)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101082007/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — SALTO (101082007)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101082007/results/en",
+      "title": "CORDIS Official Project Results — SALTO (101082007)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

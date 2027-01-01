@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101110108",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:59Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 226751.04,
+    "sum_partner_allocations_eur": 226751.04,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101110108 (NARFIB — The Novel and the Refugee: Contemporary Global Fiction and the Imaginary of Border Regimes, coordinated by UNIVERSITETET I OSLO, scheduled 2023-12-01 to 2025-11-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€226,751.04) and the sum of allocations across all 1 partner row(s) (€226,751.04, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 31 October 2024. The official CORDIS Periodic Report explicitly states that the fellowship concluded early because the researcher accepted a new position at the University of Jena. Crucially, €226,751.04 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (31 October 2024) and qualitative Periodic Report explanation for grant 101110108, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying the Novel and the Refugee: Contemporary Global Fiction and the Imaginary of Border Regimes.",
+    "whats_the_issue": "The sole beneficiary matches the €226,751 EU ceiling to the cent, but the grant was officially terminated early on 31 October 2024.",
+    "why_might_that_happen": "The official EU report explains the fellowship ended early because the researcher took a new position at the University of Jena. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101110108/en",
+      "title": "CORDIS Official Project Fact Sheet — NARFIB (101110108)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101110108/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — NARFIB (101110108)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

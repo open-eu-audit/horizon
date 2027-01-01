@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101041177",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T20:55:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1998008.75,
+    "sum_partner_allocations_eur": 1421349.82,
+    "allocation_gap_eur": 576658.93,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for ERC Consolidator Grant 101041177 (DecipherHSV, start 2022-05-01, end 2028-04-30) show a maximum EU grant ceiling of €1,998,008.75, whereas the sole listed beneficiary—Medizinische Hochschule Hannover (MHH)—shows an allocation of €1,421,349.82, producing an exact reproduced arithmetic gap of €576,658.93 (28.86%). Public primary scientific records confirm a documented host-institution transfer (portability of an ERC grant): Principal Investigator Prof. Dr. Lars Dölken led the project starting in 2022 while Chair of Virology at Julius-Maximilians-University Würzburg (reflected in the 2023 Nature Communications publication listed on CORDIS Results, PubMed PMID 37524699) and relocated in April 2024 to become Director of the Institute of Virology at Hannover Medical School (MHH). The 2024 Journal of Virology article explicitly citing grant ERC-2022-CoG-101041177-DecipherHSV (PubMed PMID 39316591) lists both the University of Würzburg and Hannover Medical School affiliations. In CORDIS snapshots after an ERC host transfer, the former host institution's budget row is often omitted while the overall project ceiling remains €1,998,008.75 and only the receiving host's remaining ceiling (€1,421,349.82) appears. As always, these figures reflect maximum EU grant ceilings rather than final audited cash disbursements.",
+    "limitations": "CORDIS does not publicly disclose the confidential ERC grant transfer amendment annex or exact audited costs reimbursed to Julius-Maximilians-University Würzburg versus remaining disbursements to Medizinische Hochschule Hannover."
+  },
+  "plain_english": {
+    "what_is_this": "Medical research studying how the common cold-sore virus stays hidden inside human cells and later reactivates, aiming to guide future antiviral treatments.",
+    "whats_the_issue": "The maximum EU grant ceiling is €2.00 million, while the single listed university (Hannover Medical School) is shown with €1.42 million—leaving €576,659 unassigned on the public list.",
+    "why_might_that_happen": "The lead scientist moved from the University of Würzburg to Hannover Medical School in April 2024 and transferred the grant. The public table lists only the new host's remaining share, not the earlier university's portion."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101041177/en",
+      "title": "CORDIS Official Project Fact Sheet — DecipherHSV (101041177)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101041177/results/en",
+      "title": "CORDIS Official Project Results & Publications — DecipherHSV (101041177)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39316591/",
+      "title": "PubMed PMID 39316591 — Journal of Virology (2024) citing ERC-2022-CoG-101041177-DecipherHSV with Würzburg and Hannover Medical School affiliations",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37524699/",
+      "title": "PubMed PMID 37524699 — Nature Communications (2023) showing PI Lars Dölken affiliated with Julius-Maximilians-University Würzburg",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

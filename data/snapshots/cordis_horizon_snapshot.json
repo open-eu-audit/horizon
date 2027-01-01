@@ -1,0 +1,15 @@
+{
+  "source_name": "European Commission CORDIS — Horizon Europe Open Data",
+  "source_url": "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip",
+  "license": "European Commission Reuse Notice (Decision 2011/833/EU / CC BY 4.0)",
+  "downloaded_utc": "2026-12-31T13:59:26.768610Z",
+  "snapshot_date": "2026-12-31",
+  "archive_sha256": "8dce863d6c3f6b1152d7f72be85eb7161ce9c6e7a3502f8912c99b1a87863f6a",
+  "total_horizon_grants_in_archive": 24628,
+  "selected_grants_count": 24628,
+  "total_organisations_count": 36367,
+  "case_shards_count": 64,
+  "org_shards_count": 64,
+  "case_shards_mb": 16.35,
+  "org_shards_mb": 10.38
+}

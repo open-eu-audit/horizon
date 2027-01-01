@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101040651",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1346126.0,
+    "sum_partner_allocations_eur": 1212684.94,
+    "allocation_gap_eur": 133441.06,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for ERC Starting Grant 101040651 (SuperCorr, 2022-06-01 to 2027-05-31) show a maximum EU grant ceiling of €1,346,126.00 while the single listed host—University of Stuttgart—is shown with €1,212,684.94, reproducing an exact allocation gap of €133,441.06 (9.91%). Public scientific records (including CORDIS Results, Nature Communications 2023, and arXiv:2303.00014) confirm an ERC host-institution transfer: Principal Investigator Prof. Dr. Mathias S. Scheurer secured and began SuperCorr at the University of Innsbruck (Austria) before taking a professorship at the University of Stuttgart (Germany) and transferring the remaining ERC grant ceiling. CORDIS retains the original €1,346,126.00 project ceiling while displaying only the current host's remaining allocation. Ceiling amounts do not represent verified final cash disbursements.",
+    "limitations": "CORDIS does not publish the non-public grant portability amendment or exact cost statements reimbursed to the University of Innsbruck before transfer to the University of Stuttgart."
+  },
+  "plain_english": {
+    "what_is_this": "Theoretical physics research studying unusual quantum behaviors and superconductivity in layered ultra-thin carbon materials like twisted graphene.",
+    "whats_the_issue": "The EU grant ceiling is €1.35 million, while the University of Stuttgart is listed with €1.21 million—leaving €133,441 (9.9%) unassigned.",
+    "why_might_that_happen": "The lead physicist started the grant at the University of Innsbruck in Austria and later moved to a professorship at the University of Stuttgart, so the public table shows only the new host's remaining share."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101040651/en",
+      "title": "CORDIS Official Project Fact Sheet — SuperCorr (101040651)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101040651/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — SuperCorr (101040651)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101040651/results/en",
+      "title": "CORDIS Official Project Results & Publications — SuperCorr (101040651)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.00014",
+      "title": "arXiv:2303.00014 — Scheurer group preprint citing Innsbruck affiliation during SuperCorr",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

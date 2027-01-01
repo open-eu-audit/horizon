@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101065374",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:59Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 230774.4,
+    "sum_partner_allocations_eur": 230774.4,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101065374 (AGNBlackHoles — Evolution and merger of dynamical assembly black holes in AGN disks, coordinated by KOBENHAVNS UNIVERSITET, scheduled 2022-08-01 to 2024-07-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€230,774.40) and the sum of allocations across all 1 partner row(s) (€230,774.40, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 18 July 2023. The official CORDIS Periodic Report explicitly states that the fellowship was terminated early because the fellow accepted a tenure-track faculty position at Zhejiang University. Crucially, €230,774.40 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (18 July 2023) and qualitative Periodic Report explanation for grant 101065374, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying evolution and merger of dynamical assembly black holes in AGN disks.",
+    "whats_the_issue": "The sole beneficiary matches the €230,774 EU ceiling to the cent, but the grant was officially terminated early on 18 July 2023.",
+    "why_might_that_happen": "The official EU report confirms the fellowship ended early because the researcher accepted a tenure-track faculty position at Zhejiang University. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101065374/en",
+      "title": "CORDIS Official Project Fact Sheet — AGNBlackHoles (101065374)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101065374/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — AGNBlackHoles (101065374)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

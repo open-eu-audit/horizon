@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101113259",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:45:55Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 119780232.74,
+    "sum_partner_allocations_eur": 119780232.74,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 8,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe EIT Knowledge and Innovation Community grant 101113259 (EITM BP 2023-2025 — EIT Manufacturing Business Plan 2023-2025, 2023-01-01 to 2025-12-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€119,780,232.74) and the sum of allocations across all 8 partner rows (€119,780,232.74, gap €0.00, with coordinator EIT Manufacturing ASBL listed at €106,472,649.34 and 1 Associated Partner Manufacturing SASU at €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm the project was officially terminated on 12 September 2025 (with Periodic Reporting published covering activities up to September 2025). Official EIT community notices and public European research-policy reporting document that following an OLAF oversight investigation into financial and procedural irregularities in proposal calls, the EIT withheld funding payments and coordinator EIT Manufacturing ASBL subsequently filed for liquidation. Crucially, €119.78M represents the original three-year maximum EU grant ceiling, not total cash actually paid out prior to funding suspension and termination.",
+    "limitations": "CORDIS displays the original €119.78M maximum grant ceiling and does not publicly disclose the exact net EU disbursements paid prior to EIT's payment freeze or any post-liquidation recovery figures."
+  },
+  "plain_english": {
+    "what_is_this": "The three-year operating plan for EIT Manufacturing, an EU-backed innovation network supporting European factories, startups, and industrial training across seven countries.",
+    "whats_the_issue": "Partner allocations match the €119.78 million EU ceiling exactly, but the grant was officially terminated early on 12 September 2025.",
+    "why_might_that_happen": "Public reporting documents that after an EU oversight inquiry into grant-call irregularities, the EU funding agency withheld payments and the lead organization (EIT Manufacturing) filed for liquidation."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101113259/en",
+      "title": "CORDIS Official Project Fact Sheet — EITM BP 2023-2025 (101113259)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101113259/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — EITM BP 2023-2025 (101113259)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://www.eit.europa.eu/our-communities/eit-manufacturing",
+      "title": "European Institute of Innovation & Technology (EIT) — EIT Manufacturing Community Page",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101065819",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 172750.08,
+    "sum_partner_allocations_eur": 143958.4,
+    "allocation_gap_eur": 28791.68,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_termination",
+    "confidence": "medium",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Postdoctoral Fellowship 101065819 (BacTheRNA — Bacterial-Derived Therapeutics based on CircRNAs, hosted by University College Dublin, start 2022-07-16, adjusted end 2024-05-15) carry both automated flags: status is TERMINATED (officially terminated on 7 November 2023) AND there is an exact arithmetic gap of €28,791.68 (16.67%, or exactly 4 of 24 monthly unit-cost installments) between the €172,750.08 EU grant ceiling and University College Dublin's listed €143,958.40 allocation. The official CORDIS Periodic Report explicitly states: 'This project was terminated early so it did not reach its full objectives and potential', noting that a probiotic strain and DNA plasmids were designed but not tested or validated. However, neither CORDIS nor public university records state the specific underlying reason for the early termination (e.g., fellow departure for another post vs. technical feasibility). Crucially, €172,750.08 is the original maximum ceiling and €143,958.40 is the adjusted partner ceiling, not confirmed net cash disbursed.",
+    "limitations": "CORDIS confirms early termination on 7 November 2023 and notes uncompleted experiments, but does not disclose the specific reason the fellowship ended early or the final audited EU cash amount paid to University College Dublin."
+  },
+  "plain_english": {
+    "what_is_this": "A biotechnology fellowship at University College Dublin exploring whether harmless probiotic bacteria can be used to produce affordable RNA medicines.",
+    "whats_the_issue": "The grant was terminated early on 7 November 2023 and the host's listed budget (€143,958) is €28,792 (exactly 4 of 24 months) below the €172,750 EU ceiling.",
+    "why_might_that_happen": "The official EU report confirms the project ended early before key lab tests were finished, leaving four months unassigned, but no public record states why the fellowship stopped."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101065819/en",
+      "title": "CORDIS Official Project Fact Sheet — BacTheRNA (101065819)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101065819/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — BacTheRNA (101065819)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

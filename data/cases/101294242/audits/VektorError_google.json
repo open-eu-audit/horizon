@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101294242",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.1"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1971586.46,
+    "sum_partner_allocations_eur": 1971586.46,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 13,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Verified official HORIZON record 101294242 (AMBIENT): €1,971,586.46 maximum EU commitment matches €1,971,586.46 across 13 listed partner row(s) (difference €0.00). Reconciled under EU-R5 (portable grant transfer, associated partner outgoing cost, or official ecContribution match). Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
+  },
+  "plain_english": {
+    "what_is_this": "A 13-partner European project helping public buyers adopt climate-friendly, sustainable building materials inspired by the New European Bauhaus.",
+    "whats_the_issue": "All €1.97M matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101294242/en",
+      "title": "CORDIS Official Project Fact Sheet — AMBIENT (101294242)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

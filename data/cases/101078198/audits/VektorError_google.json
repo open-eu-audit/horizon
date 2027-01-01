@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101078198",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1650778.0,
+    "sum_partner_allocations_eur": 1650778.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-ERC grant 101078198 (IMMUNO-TEX — Overcoming resistance to immunotherapy: Immunostimulatory tumor-derived extracellular vesicles as multifunctional anticancer agents, coordinated by KLINIKUM DER TECHNISCHEN UNIVERSITÄT MÜNCHEN (TUM KLINIKUM), scheduled 2023-05-01 to 2028-04-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€1,650,778.00) and the sum of allocations across all 1 partner row(s) (€1,650,778.00, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 1 June 2023. The official CORDIS Periodic Report explicitly states that the grant was terminated before project initiation. Crucially, €1,650,778.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (1 June 2023) and qualitative Periodic Report explanation for grant 101078198, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier research project investigating overcoming resistance to immunotherapy: Immunostimulatory tumor-derived extracellular vesicles as multifunctional anticancer agents.",
+    "whats_the_issue": "The sole beneficiary matches the €1.65 million EU ceiling to the cent, but the grant was officially terminated early on 1 June 2023.",
+    "why_might_that_happen": "The official EU report confirms the project was terminated before it ever started. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101078198/en",
+      "title": "CORDIS Official Project Fact Sheet — IMMUNO-TEX (101078198)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101078198/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — IMMUNO-TEX (101078198)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101040529",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1496500.0,
+    "sum_partner_allocations_eur": 1251212.46,
+    "allocation_gap_eur": 245287.54,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for ERC Starting Grant 101040529 (PECAN, 2022-10-01 to 2027-09-30) list a maximum EU grant ceiling of €1,496,500.00 and a single listed host—Institut Pasteur—at €1,251,212.46, reproducing an exact allocation gap of €245,287.54 (16.39%). Public scientific records and peer-reviewed publications (PLOS Biology and PubMed) confirm an ERC host-institution transfer: Principal Investigator Dr. Aude Bernheim launched the project while affiliated with INSERM / Université Paris Cité and subsequently moved her Molecular Diversity of Microbes unit to Institut Pasteur, transferring the remaining grant ceiling. CORDIS lists only the current host's remaining allocation while preserving the original €1,496,500.00 project ceiling. Figures represent maximum ceilings, not final audited cash payouts.",
+    "limitations": "CORDIS does not disclose the non-public grant transfer amendment or exact costs reimbursed to the initial host institution before Institut Pasteur assumed hosting duties."
+  },
+  "plain_english": {
+    "what_is_this": "Biology research studying how bacteria defend themselves against viruses to uncover new biological ideas for future human antiviral medicines.",
+    "whats_the_issue": "The EU grant ceiling is €1.50 million, while the single listed host (Institut Pasteur) is shown with €1.25 million—leaving €245,288 unassigned.",
+    "why_might_that_happen": "The lead scientist started the project at another French research institution and later moved her lab to Institut Pasteur, transferring the remaining grant budget while the earlier host's row is omitted."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101040529/en",
+      "title": "CORDIS Official Project Fact Sheet — PECAN (101040529)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101040529/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — PECAN (101040529)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002717",
+      "title": "PLOS Biology (2024) — Aude Bernheim Molecular Diversity of Microbes at Institut Pasteur",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41813925/",
+      "title": "PubMed PMID 41813925 — Aude Bernheim publication showing institutional affiliations",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

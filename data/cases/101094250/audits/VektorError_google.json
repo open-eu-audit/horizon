@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101094250",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.1"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 9569677.5,
+    "sum_partner_allocations_eur": 9569677.5,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 30,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Verified official HORIZON record 101094250 (IMAGINE): €9,569,677.50 maximum EU commitment matches €9,569,677.50 across 30 listed partner row(s) (difference €0.00). Reconciled under EU-R5 (portable grant transfer, associated partner outgoing cost, or official ecContribution match). Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
+  },
+  "plain_english": {
+    "what_is_this": "A 30-partner life-sciences project led by the European Molecular Biology Laboratory developing next-generation microscopes and software to image living cells in detail.",
+    "whats_the_issue": "All €9.57M matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101094250/en",
+      "title": "CORDIS Official Project Fact Sheet — IMAGINE (101094250)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101094250/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — IMAGINE (101094250)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://www.embl.org/about/info/imagine/",
+      "title": "EMBL Official Project Page — IMAGINE",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

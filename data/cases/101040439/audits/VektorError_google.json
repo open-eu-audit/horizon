@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101040439",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1499477.5,
+    "sum_partner_allocations_eur": 1449115.0,
+    "allocation_gap_eur": 50362.5,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for ERC Starting Grant 101040439 (REASONS F1RST, 2022-10-01 to 2027-09-30) show a maximum EU grant ceiling of €1,499,477.50 while the sole listed beneficiary—Universität Bielefeld—shows €1,449,115.00, reproducing an exact arithmetic difference of €50,362.50 (3.36%). Official project and researcher websites (thestructureofnormativity.net and benjaminkiesewetter.net) confirm an ERC host-institution transfer: Principal Investigator Prof. Dr. Benjamin Kiesewetter originally received the ERC grant at Humboldt-Universität zu Berlin before accepting a professorship at Bielefeld University and transferring the project. CORDIS retains the original €1,499,477.50 project ceiling while listing only Bielefeld University's remaining ceiling. Figures reflect maximum grant ceilings rather than final audited cash disbursements.",
+    "limitations": "CORDIS does not disclose the confidential ERC transfer amendment annex or exact audited costs reimbursed to Humboldt-Universität zu Berlin prior to the transfer to Bielefeld University."
+  },
+  "plain_english": {
+    "what_is_this": "Philosophy research examining whether moral values, obligations, and beliefs can all be explained through a unified theory of human reasons.",
+    "whats_the_issue": "The maximum EU grant ceiling is €1.50 million, while Bielefeld University is listed with €1.45 million—leaving €50,363 (3.4%) unassigned.",
+    "why_might_that_happen": "The lead professor won the grant at Humboldt University in Berlin and later moved to Bielefeld University, transferring the project so only the new university's remaining share appears."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101040439/en",
+      "title": "CORDIS Official Project Fact Sheet — REASONS F1RST (101040439)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101040439/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — REASONS F1RST (101040439)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://thestructureofnormativity.net/",
+      "title": "REASONS F1RST Official Project Website",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://www.benjaminkiesewetter.net/",
+      "title": "Prof. Dr. Benjamin Kiesewetter Official Academic Website",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

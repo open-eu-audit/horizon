@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101117399",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1499453.0,
+    "sum_partner_allocations_eur": 1499453.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-ERC grant 101117399 (BiosenSAI — Biosensing by Sequence-based Activity Inference, coordinated by UNIVERSITAET REGENSBURG, scheduled 2024-02-01 to 2029-01-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€1,499,453.00) and the sum of allocations across all 1 partner row(s) (€1,499,453.00, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 31 May 2025. The official CORDIS Periodic Report states that ERC funding was discontinued after 17 months due to a change in the Principal Investigator's host institution, with research continuing at the new host. Crucially, €1,499,453.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (31 May 2025) and qualitative Periodic Report explanation for grant 101117399, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier research project investigating biosensing by Sequence-based Activity Inference.",
+    "whats_the_issue": "The sole beneficiary matches the €1.50 million EU ceiling to the cent, but the grant was officially terminated early on 31 May 2025.",
+    "why_might_that_happen": "The official EU report explains that EU funding stopped after 17 months because the lead scientist changed host institutions and continued the work at the new university. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101117399/en",
+      "title": "CORDIS Official Project Fact Sheet — BiosenSAI (101117399)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101117399/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — BiosenSAI (101117399)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

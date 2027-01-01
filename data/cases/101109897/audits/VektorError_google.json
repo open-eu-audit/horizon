@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101109897",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:10:12Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 211754.88,
+    "sum_partner_allocations_eur": 211754.88,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101109897 (GLmelt — Ocean incursion and melting near ice-sheet grounding lines via high-resolution large-eddy simulations, coordinated by ECOLE NORMALE SUPERIEURE DE LYON, scheduled 2024-04-01 to 2026-03-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€211,754.88) and the sum of allocations across all 2 partner row(s) (€211,754.88, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 15 November 2024. The official CORDIS Periodic Report explicitly states that due to personal reasons of the fellow, the project ran for 6 out of 24 scheduled months before early termination. Crucially, €211,754.88 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (15 November 2024) and qualitative Periodic Report explanation for grant 101109897, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying ocean incursion and melting near ice-sheet grounding lines via high-resolution large-eddy simulations.",
+    "whats_the_issue": "All 2 partner allocations match the €211,755 EU ceiling to the cent, but the grant was officially terminated early on 15 November 2024.",
+    "why_might_that_happen": "The official EU report states the fellowship ran for six of its 24 planned months before ending early for personal reasons. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101109897/en",
+      "title": "CORDIS Official Project Fact Sheet — GLmelt (101109897)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101109897/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — GLmelt (101109897)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

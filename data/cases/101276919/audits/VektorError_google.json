@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101276919",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T23:15:23Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 232916.16,
+    "sum_partner_allocations_eur": 232916.16,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101276919 (UNCERTAIN — How the Brain Predicts under Uncertainty in Language Comprehension, coordinated by STICHTING RADBOUD UNIVERSITEIT) reproduce an exact arithmetic match: the maximum EU grant ceiling of €232,916.16 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€232,916.16, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2026-10-01 to 2028-09-30) with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101276919, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying how the Brain Predicts under Uncertainty in Language Comprehension.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €232,916 maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101276919/en",
+      "title": "CORDIS Official Project Fact Sheet — UNCERTAIN (101276919)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

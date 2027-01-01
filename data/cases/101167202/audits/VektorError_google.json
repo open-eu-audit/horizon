@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101167202",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:19:17Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 9936185.0,
+    "sum_partner_allocations_eur": 9936185.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-ERC-SYG grant 101167202 (ClonEScape — Tracing the origin of clonal pathogenesis, coordinated by THE CHANCELLOR MASTERS AND SCHOLARS OF THE UNIVERSITY OF CAMBRIDGE) reproduce an exact arithmetic match: the maximum EU grant ceiling of €9,936,185.00 equals the exact sum of net EU allocations across all 3 listed partner row(s) (€9,936,185.00, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2025-04-01 to 2031-03-31) with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101167202, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier research project investigating tracing the origin of clonal pathogenesis.",
+    "whats_the_issue": "No discrepancy: all 3 listed partner allocations match the €9.94 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101167202/en",
+      "title": "CORDIS Official Project Fact Sheet — ClonEScape (101167202)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

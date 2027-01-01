@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "190140802",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:07:04Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2498125.0,
+    "sum_partner_allocations_eur": 2498125.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-EIC-ACC-BF grant 190140802 (PICO-NGS — First time ultra-sensitive and simultaneous quantification of proteins, interactions, and post-translational modifications in single cells to enable exponential growth in proteomics and interactomics, coordinated by ACTOME GMBH, scheduled 2023-08-01 to 2025-07-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€2,498,125.00) and the sum of allocations across all 1 partner row(s) (€2,498,125.00, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 8 May 2025. The official CORDIS Periodic Report explains that after encountering scale-up challenges for its revised high-compartment cartridge design, the beneficiary made a strategic pivot toward the more commercially promising extracellular vesicle market, leading to early termination. Crucially, €2,498,125.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (8 May 2025) and qualitative Periodic Report explanation for grant 190140802, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A deep-tech company innovation project developing first time ultra-sensitive and simultaneous quantification of proteins, interactions, and post-translational modifications in single cells to enable exponential growth in proteomics and interactomics.",
+    "whats_the_issue": "The sole beneficiary matches the €2.50 million EU ceiling to the cent, but the grant was officially terminated early on 8 May 2025.",
+    "why_might_that_happen": "The official EU report explains that scaling challenges combined with the company's strategic pivot toward a more commercially promising biotechnology market led to early closure. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/190140802/en",
+      "title": "CORDIS Official Project Fact Sheet — PICO-NGS (190140802)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/190140802/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — PICO-NGS (190140802)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

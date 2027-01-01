@@ -1,0 +1,21 @@
+{
+  "updated_utc": "2026-12-31T15:07:58.341785Z",
+  "programmes": {
+    "H2020": {
+      "count": 35389,
+      "total_eur": 68333188636.87,
+      "allocation_gap_cases": 131,
+      "terminated_cases": 2133,
+      "shards_mb": 18.52,
+      "snapshot_date": "2026-12-31"
+    },
+    "KOHESIO": {
+      "count": 9736,
+      "total_eur": 227645461734.77,
+      "allocation_gap_cases": 0,
+      "terminated_cases": 0,
+      "shards_mb": 2.9,
+      "snapshot_date": "2026-12-31"
+    }
+  }
+}

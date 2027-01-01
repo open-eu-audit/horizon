@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101125807",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1998750.0,
+    "sum_partner_allocations_eur": 1998750.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-ERC grant 101125807 (TIDALWAVE — Tidal Disruption Events: A New Black Hole Census, coordinated by THE HEBREW UNIVERSITY OF JERUSALEM, scheduled 2024-07-01 to 2030-06-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€1,998,750.00) and the sum of allocations across all 1 partner row(s) (€1,998,750.00, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 26 January 2026. The official CORDIS Periodic Report explicitly states that the grant was terminated early due to the departure of the Principal Investigator from his ERC-associated country. Crucially, €1,998,750.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (26 January 2026) and qualitative Periodic Report explanation for grant 101125807, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier research project investigating tidal Disruption Events: A New Black Hole Census.",
+    "whats_the_issue": "The sole beneficiary matches the €2.00 million EU ceiling to the cent, but the grant was officially terminated early on 26 January 2026.",
+    "why_might_that_happen": "The official EU report confirms the grant ended early because the lead scientist moved out of a country eligible to host the European grant. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101125807/en",
+      "title": "CORDIS Official Project Fact Sheet — TIDALWAVE (101125807)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101125807/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — TIDALWAVE (101125807)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

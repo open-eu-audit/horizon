@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101106893",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 189687.36,
+    "sum_partner_allocations_eur": 189687.36,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101106893 (TWINCER — Multi-scale research on nano-twinned thermal barrier coatings with high strength and toughness, coordinated by TECHNISCHE UNIVERSITAET MUENCHEN, scheduled 2024-03-01 to 2026-02-28) reproduce an exact arithmetic match between the maximum EU grant ceiling (€189,687.36) and the sum of allocations across all 1 partner row(s) (€189,687.36, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 30 June 2025. The official CORDIS Periodic Report explicitly states that the project never started. Crucially, €189,687.36 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (30 June 2025) and qualitative Periodic Report explanation for grant 101106893, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying multi-scale research on nano-twinned thermal barrier coatings with high strength and toughness.",
+    "whats_the_issue": "The sole beneficiary matches the €189,687 EU ceiling to the cent, but the grant was officially terminated early on 30 June 2025.",
+    "why_might_that_happen": "The official EU report confirms the project was terminated before it ever started. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101106893/en",
+      "title": "CORDIS Official Project Fact Sheet — TWINCER (101106893)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101106893/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — TWINCER (101106893)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

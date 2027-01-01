@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101202459",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:47:58Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 102262283.43,
+    "sum_partner_allocations_eur": 102262283.43,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 45,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-JU-RIA grant 101202459 (DARE SGA 1 — Digital Autonomy for RISC-V in Europe (Specific Grant Agreement 1), coordinated by BARCELONA SUPERCOMPUTING CENTER CENTRO NACIONAL DE SUPERCOMPUTACION) reproduce an exact arithmetic match: the maximum EU grant ceiling of €102,262,283.43 equals the exact sum of net EU allocations across all 45 listed partner row(s) (€102,262,283.43, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2025-03-01 to 2028-02-29) with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101202459, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 45-partner computing initiative led by Barcelona Supercomputing Center developing open-source European processors for supercomputers and artificial intelligence.",
+    "whats_the_issue": "No discrepancy: all 45 listed partner allocations match the €102.26 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101202459/en",
+      "title": "CORDIS Official Project Fact Sheet — DARE SGA 1 (101202459)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101202459/results/en",
+      "title": "CORDIS Official Project Results — DARE SGA 1 (101202459)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

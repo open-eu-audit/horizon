@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101070144",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T23:45:01Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4970860.0,
+    "sum_partner_allocations_eur": 4970860.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 12,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-RIA grant 101070144 (EuRyQa — European infrastructure for Rydberg Quantum Computing, coordinated by UNIVERSITE DE STRASBOURG, scheduled 2022-10-01 to 2026-03-31) reproduce an exact arithmetic match: the maximum EU grant ceiling of €4,970,860.00 equals the exact sum of net EU allocations across all 12 listed partner rows (€4,970,860.00, allocation gap €0.00). While the standard CORDIS HTML fact sheet URL currently returns an empty HTTP 302 redirect, live verification via the official CORDIS Search JSON endpoint confirms the project remains SIGNED with matching €4,970,860 ceiling (last updated 2026-11-07) and is featured on the official EU Quantum Flagship portal. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "The standard CORDIS HTML URL (/project/id/101070144/en) currently returns an empty HTTP 302 redirect, so live verification used the official CORDIS Search JSON endpoint; actual interim or final cash disbursements are not published on CORDIS."
+  },
+  "plain_english": {
+    "what_is_this": "A 12-partner European research project working on European infrastructure for Rydberg Quantum Computing.",
+    "whats_the_issue": "No discrepancy: all 12 listed partner allocations match the €4.97 million maximum EU grant ceiling to the cent, with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. The standard CORDIS web page redirects blankly, so live status was checked via the official CORDIS search feed; ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/search/en?q=contenttype%3D%27project%27%20AND%20%27101070144%27&format=json",
+      "title": "CORDIS Official Search JSON Record — EuRyQa (101070144)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://qt.eu/projects/computing/euryqa",
+      "title": "European Quantum Flagship Official Project Page — EuRyQa",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

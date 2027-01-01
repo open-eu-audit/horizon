@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101066532",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T23:15:23Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 181152.96,
+    "sum_partner_allocations_eur": 181152.96,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101066532 (SMARTBATT — Smart electrolyte with inherent flame-retardancy for next generation fire-safe lithium-ion batteries., coordinated by FUNDACION IMDEA MATERIALES) reproduce an exact arithmetic match: the maximum EU grant ceiling of €181,152.96 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€181,152.96, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101066532, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying smart electrolyte with inherent flame-retardancy for next generation fire-safe lithium-ion batteries.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €181,153 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101066532/en",
+      "title": "CORDIS Official Project Fact Sheet — SMARTBATT (101066532)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

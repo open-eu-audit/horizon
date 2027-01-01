@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101083409",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T20:55:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3924195.0,
+    "sum_partner_allocations_eur": 3373043.75,
+    "allocation_gap_eur": 551151.25,
+    "partner_row_count": 6,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "grant_amendment_or_unused_ceiling",
+    "confidence": "medium",
+    "summary": "Official EU CORDIS records for Horizon Europe Research and Innovation Action 101083409 (Micro-Bio-CHP, coordinated by BIOS Bioenergiesysteme GmbH, 2022-10-01 to 2026-03-31) list a maximum EU grant ceiling of €3,924,195.00, while the 6 listed partner rows sum to €3,373,043.75 (BIOS €1,546,605.00, Fraunhofer €1,035,272.50, Wuppertal Institut €316,740.00, HYSYTECH €312,796.25, CATATOR €161,630.00, and INERGIO Technologies SA €0.00), reproducing an exact arithmetic difference of €551,151.25 (14.04%). Public consortium records (microbiochp-project.eu and the Wuppertal Institute's March 25, 2026 Final Workshop announcement) confirm that the project operated normally through its scheduled March 2026 completion, tested the prototype system in a dedicated facility, and retained all six consortium partners without termination. Structurally, INERGIO Technologies SA (Lausanne, Switzerland) participates as a non-EU Associated Partner listed at €0 EU contribution under a 2021-call grant (HORIZON-CL5-2021-D3-03-08), meaning Swiss participation was funded via Swiss national channels rather than direct EU payouts. While a €551,151.25 gap between the headline ceiling and EU beneficiary sum is consistent with either a Swiss associated-partner budget remaining in the header ceiling or an unallocated/amended EU ceiling adjustment, no public EU amendment annex or Swiss funding table explicitly reconciles that exact euro amount. The €3.92M figure is a maximum ceiling, not verified cash spent.",
+    "limitations": "Neither CORDIS nor the project website publishes Grant Agreement Annex 2 budget tables, any grant amendments, final disbursed EU payments, or the exact Swiss federal grant amount awarded to INERGIO Technologies SA to reconcile the €551,151.25 difference."
+  },
+  "plain_english": {
+    "what_is_this": "Building a compact wood-gas, fuel-cell, and solar energy unit so apartment buildings can produce nearly all of their own heat and electricity with very low emissions.",
+    "whats_the_issue": "The EU grant ceiling is €3.92 million, but the five EU-funded partners add up to €3.37 million—leaving €551,151 (14.0%) unassigned in the public partner list.",
+    "why_might_that_happen": "The sixth partner is a Swiss fuel-cell company listed at €0 EU funding because Swiss participants receive national funding instead. Public records do not publish the detailed budget amendment needed to confirm if that explains the entire gap."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101083409/en",
+      "title": "CORDIS Official Project Fact Sheet — Micro-Bio-CHP (101083409)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://microbiochp-project.eu/project",
+      "title": "Micro-Bio-CHP Official Project Overview",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://microbiochp-project.eu/consortium",
+      "title": "Micro-Bio-CHP Official Consortium Partner List",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://wupperinst.org/en/a/wi/a/s/ad/9234/",
+      "title": "Wuppertal Institute — Final Workshop of the Micro-Bio-CHP Project (25 March 2026)",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

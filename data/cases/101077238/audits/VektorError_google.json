@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101077238",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1499828.0,
+    "sum_partner_allocations_eur": 1499828.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-ERC grant 101077238 (HELIOS — Hybrid Electrochemically-paired Light Irradiated Organic Synthesis, coordinated by UNIVERSITAET REGENSBURG, scheduled 2023-11-01 to 2028-10-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€1,499,828.00) and the sum of allocations across all 1 partner row(s) (€1,499,828.00, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 15 December 2023. The official CORDIS Periodic Report explicitly states that the ERC Starting Grant was terminated early so the Principal Investigator could transition to the UK Research and Innovation (UKRI) Horizon Europe Guarantee funding scheme. Crucially, €1,499,828.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (15 December 2023) and qualitative Periodic Report explanation for grant 101077238, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier research project investigating hybrid Electrochemically-paired Light Irradiated Organic Synthesis.",
+    "whats_the_issue": "The sole beneficiary matches the €1.50 million EU ceiling to the cent, but the grant was officially terminated early on 15 December 2023.",
+    "why_might_that_happen": "The official EU report explains the grant was ended early so the lead scientist could switch to the UK's national Horizon Europe Guarantee funding scheme. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101077238/en",
+      "title": "CORDIS Official Project Fact Sheet — HELIOS (101077238)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101077238/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — HELIOS (101077238)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

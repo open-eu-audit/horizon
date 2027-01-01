@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101113034",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:47:06Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 155517769.0,
+    "sum_partner_allocations_eur": 155517769.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 7,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-EIT-KIC grant 101113034 (EIT RM BP23-25 — EIT RawMatrials Business Plan 2023-2025, coordinated by EIT RAW MATERIALS GMBH) reproduce an exact arithmetic match: the maximum EU grant ceiling of €155,517,769.00 equals the exact sum of net EU allocations across all 7 listed partner row(s) (€155,517,769.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101113034, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "The 2023–2025 operating plan for Europe's raw-materials innovation community, supporting sustainable mining, mineral recycling, and secure supplies for green industries.",
+    "whats_the_issue": "No discrepancy: all 7 listed partner allocations match the €155.52 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101113034/en",
+      "title": "CORDIS Official Project Fact Sheet — EIT RM BP23-25 (101113034)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101113034/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — EIT RM BP23-25 (101113034)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101113034/results/en",
+      "title": "CORDIS Official Project Results — EIT RM BP23-25 (101113034)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

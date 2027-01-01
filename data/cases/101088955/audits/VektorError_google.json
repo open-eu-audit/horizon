@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101088955",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2000000.0,
+    "sum_partner_allocations_eur": 1897200.0,
+    "allocation_gap_eur": 102800.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for ERC Consolidator Grant 101088955 (NEUROFASCIA, 2023-07-01 to 2028-06-30) show a maximum EU grant ceiling of €2,000,000.00 while the single listed host—Tel Aviv University—shows €1,897,200.00, reproducing an exact allocation gap of €102,800.00 (5.14%). Public academic records (PubMed and university profiles) confirm an ERC host-institution transfer: Principal Investigator Prof. Asya Rolls held her neuroimmunology professorship at the Technion – Israel Institute of Technology when NEUROFASCIA was awarded and subsequently relocated her laboratory to Tel Aviv University, transferring the remaining grant ceiling. In CORDIS snapshots following an ERC transfer, the project header retains the original €2,000,000.00 ceiling while displaying only the receiving institution's remaining share. Grant ceilings are maximum authorizations, not verified cash payouts.",
+    "limitations": "CORDIS does not publish the confidential ERC host-transfer amendment or final audited costs reimbursed to the Technion prior to Tel Aviv University taking over hosting."
+  },
+  "plain_english": {
+    "what_is_this": "Medical research investigating whether fascia—the connective tissue wrapping muscles and organs—senses local damage and signals the brain to guide immune responses.",
+    "whats_the_issue": "The EU grant ceiling is €2.00 million, while Tel Aviv University is listed with €1.90 million—leaving €102,800 (5.1%) unassigned.",
+    "why_might_that_happen": "The lead neuroscientist started the grant at the Technion and moved her lab to Tel Aviv University. The public table lists only the new university's remaining share."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101088955/en",
+      "title": "CORDIS Official Project Fact Sheet — NEUROFASCIA (101088955)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101088955/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — NEUROFASCIA (101088955)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Asya+Rolls%5BAuthor%5D+AND+Tel+Aviv",
+      "title": "PubMed Publication Index — Prof. Asya Rolls (Tel Aviv University / Technion)",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

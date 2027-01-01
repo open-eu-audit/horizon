@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101040238",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1499651.0,
+    "sum_partner_allocations_eur": 1378301.0,
+    "allocation_gap_eur": 121350.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for ERC Starting Grant 101040238 (BeyondRVE, 2022-07-01 to 2027-06-30) list a maximum EU grant ceiling of €1,499,651.00 and a single listed host—Universität Duisburg-Essen—at €1,378,301.00, reproducing an exact arithmetic gap of €121,350.00 (8.09%). Public scientific records (CORDIS Results with 31 peer-reviewed articles, Computational Mechanics DOI 10.1007/s00466-024-02447-7, and arXiv:2308.05580) confirm an ERC grant portability transfer: Principal Investigator Prof. Dr. Matti Schneider began the ERC project while at the Karlsruhe Institute of Technology (KIT) and relocated his research group to the University of Duisburg-Essen in 2023, transferring the remaining ceiling. CORDIS keeps the original €1,499,651.00 ceiling in the project header while showing only the receiving university's share. Ceilings do not equal audited cash spent.",
+    "limitations": "The formal ERC transfer amendment and exact audited costs settled with Karlsruhe Institute of Technology prior to the 2023 move to University of Duisburg-Essen are not publicly disclosed in CORDIS."
+  },
+  "plain_english": {
+    "what_is_this": "Engineering research creating faster computer models to predict the strength and reliability of composite materials used in lightweight structures.",
+    "whats_the_issue": "The EU grant ceiling is €1.50 million, while the University of Duisburg-Essen is listed with €1.38 million—leaving €121,350 (8.1%) unassigned.",
+    "why_might_that_happen": "The lead professor began this grant at Karlsruhe Institute of Technology and moved his research group to the University of Duisburg-Essen in 2023, leaving only the new host's remaining share on the public list."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101040238/en",
+      "title": "CORDIS Official Project Fact Sheet — BeyondRVE (101040238)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101040238/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — BeyondRVE (101040238)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://doi.org/10.1007/s00466-024-02447-7",
+      "title": "Computational Mechanics (2024) — Matti Schneider BeyondRVE publication",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.05580",
+      "title": "arXiv:2308.05580 — Matti Schneider BeyondRVE preprint",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

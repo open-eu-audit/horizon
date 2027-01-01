@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101151610",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 191760.0,
+    "sum_partner_allocations_eur": 191760.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101151610 (AgileSim — Contributions of muscle mechanics and sensorimotor control to agile locomotion, coordinated by KATHOLIEKE UNIVERSITEIT LEUVEN, scheduled 2024-05-01 to 2026-04-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€191,760.00) and the sum of allocations across all 1 partner row(s) (€191,760.00, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 31 January 2025. The official CORDIS Periodic Report explicitly notes that the fellow transitioned into a new faculty position, with simulations continuing in that new role. Crucially, €191,760.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (31 January 2025) and qualitative Periodic Report explanation for grant 101151610, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying contributions of muscle mechanics and sensorimotor control to agile locomotion.",
+    "whats_the_issue": "The sole beneficiary matches the €191,760 EU ceiling to the cent, but the grant was officially terminated early on 31 January 2025.",
+    "why_might_that_happen": "The official EU report notes that the fellow moved into a new university faculty job, ending the fellowship early. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101151610/en",
+      "title": "CORDIS Official Project Fact Sheet — AgileSim (101151610)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101151610/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — AgileSim (101151610)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

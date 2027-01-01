@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101203827",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:22Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 179006.16,
+    "sum_partner_allocations_eur": 179006.16,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101203827 (UltracoldTetramers — Optical formation of ground state ultracold tetratomic molecules, coordinated by UNIWERSYTET WARSZAWSKI, scheduled 2025-04-07 to 2027-04-06) reproduce an exact arithmetic match between the maximum EU grant ceiling (€179,006.16) and the sum of allocations across all 1 partner row(s) (€179,006.16, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 14 December 2025. The official CORDIS Periodic Report explicitly states that the project lasted about 8 months because the researcher obtained a permanent academic position elsewhere. Crucially, €179,006.16 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (14 December 2025) and qualitative Periodic Report explanation for grant 101203827, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying optical formation of ground state ultracold tetratomic molecules.",
+    "whats_the_issue": "The sole beneficiary matches the €179,006 EU ceiling to the cent, but the grant was officially terminated early on 14 December 2025.",
+    "why_might_that_happen": "The official EU report explains the fellowship lasted about eight months before ending when the researcher obtained a permanent university position elsewhere. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101203827/en",
+      "title": "CORDIS Official Project Fact Sheet — UltracoldTetramers (101203827)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101203827/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — UltracoldTetramers (101203827)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101164053",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:29:41Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2324645.0,
+    "sum_partner_allocations_eur": 2324645.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 6,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe EURATOM-RIA grant 101164053 (MaLaR — Novel 2D-3D Materials for Lanthanide Recovery from Nuclear Waste, coordinated by HELMHOLTZ-ZENTRUM DRESDEN-ROSSENDORF EV) reproduce an exact arithmetic match: the maximum EU grant ceiling of €2,324,645.00 equals the exact sum of net EU allocations across all 6 listed partner row(s) (€2,324,645.00, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2025-01-01 to 2027-12-31) with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101164053, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 6-partner European research project working on novel 2D-3D Materials for Lanthanide Recovery from Nuclear Waste.",
+    "whats_the_issue": "No discrepancy: all 6 listed partner allocations match the €2.32 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101164053/en",
+      "title": "CORDIS Official Project Fact Sheet — MaLaR (101164053)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

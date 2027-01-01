@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101105624",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 172963.44,
+    "sum_partner_allocations_eur": 123984.72,
+    "allocation_gap_eur": 48978.72,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "grant_amendment_or_unused_ceiling",
+    "confidence": "medium",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Postdoctoral Fellowship 101105624 (LiquidWallCat, 2023-05-01 to 2025-04-30) list a maximum EU grant ceiling of €172,963.44 while the single listed beneficiary—Fundación IMDEA Nanociencia (Spain)—shows €123,984.72, reproducing an exact arithmetic difference of €48,978.72 (28.32%). Live CORDIS reporting confirms the fellowship reached its scheduled end date in April 2025 and is now closed with full Periodic Reporting published. In MSCA unit-cost fellowships, a ~28% difference between the original 24-month ceiling and a single host's listed allocation typically reflects a shortened duration, family-allowance recalculation, or unlisted host/secondment amendment, but no public document specifies which adjustment occurred. Figures reflect maximum ceilings rather than confirmed final cash payouts.",
+    "limitations": "CORDIS does not publish MSCA grant amendment annexes, exact fellowship person-months claimed, or final audited payments to Fundación IMDEA Nanociencia explaining the €48,978.72 residual."
+  },
+  "plain_english": {
+    "what_is_this": "Chemistry research building tiny continuous-flow reactors with magnetic liquid walls to speed up cleaner pharmaceutical and chemical manufacturing.",
+    "whats_the_issue": "The maximum EU ceiling is €172,963, while the listed Spanish research institute shows €123,985—leaving €48,979 (28.3%) unassigned.",
+    "why_might_that_happen": "The fellowship finished on schedule with its official report published. The lower partner figure likely reflects fewer months worked, an allowance adjustment, or an unprinted budget update, as exact settlement sheets are private."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101105624/en",
+      "title": "CORDIS Official Project Fact Sheet — LiquidWallCat (101105624)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101105624/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — LiquidWallCat (101105624)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

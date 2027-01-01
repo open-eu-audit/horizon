@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101207446",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:55Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 263393.28,
+    "sum_partner_allocations_eur": 263393.28,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101207446 (VDROP-PORT — Voltage Drops Improvement at Ferry Ports by Integrating Distributed Resources and Predictive Analytics(VDROP-PORT), coordinated by SYDDANSK UNIVERSITET, scheduled 2025-12-01 to 2027-11-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€263,393.28) and the sum of allocations across all 1 partner row(s) (€263,393.28, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 26 May 2026. The official CORDIS Periodic Report explicitly states that the researcher received another job offer between application and grant signature, so the contract was cancelled with no work done and no costs incurred. Crucially, €263,393.28 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (26 May 2026) and qualitative Periodic Report explanation for grant 101207446, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying voltage Drops Improvement at Ferry Ports by Integrating Distributed Resources and Predictive Analytics.",
+    "whats_the_issue": "The sole beneficiary matches the €263,393 EU ceiling to the cent, but the grant was officially terminated early on 26 May 2026.",
+    "why_might_that_happen": "The official EU report states the researcher accepted another offer before starting, so the contract was cancelled with no work done and zero costs incurred. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101207446/en",
+      "title": "CORDIS Official Project Fact Sheet — VDROP-PORT (101207446)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101207446/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — VDROP-PORT (101207446)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

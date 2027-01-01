@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101116227",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1708614.0,
+    "sum_partner_allocations_eur": 1666199.62,
+    "allocation_gap_eur": 42414.38,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for ERC Starting Grant 101116227 (2P-BRAINSCOPY, 2024-01-01 to 2028-12-31) show a maximum EU grant ceiling of €1,708,614.00 while the single listed host—Fundació Institut de Bioenginyeria de Catalunya (IBEC, Spain)—is shown with €1,666,199.62, reproducing an exact arithmetic gap of €42,414.38 (2.48%). Official institutional pages from both the Institut de la Vision in Paris and IBEC in Barcelona confirm an ERC host-institution transfer: Principal Investigator Dr. Nicolò Accanto initiated 2P-BRAINSCOPY at the Institut de la Vision / INSERM in Paris and subsequently established his Nonlinear Photonics for Neuroscience group at IBEC in Barcelona, transferring the remaining grant ceiling. CORDIS retains the original €1,708,614.00 header ceiling while showing only the receiving host's remaining allocation. Ceilings are not verified final cash payouts.",
+    "limitations": "CORDIS does not publish the confidential ERC host-transfer amendment or exact initial expenses settled with Institut de la Vision / INSERM prior to transfer to IBEC."
+  },
+  "plain_english": {
+    "what_is_this": "Neuroscience and optics research building a tiny two-photon fiber microscope to watch large networks of brain cells in action at high speed.",
+    "whats_the_issue": "The maximum EU grant ceiling is €1.71 million, while the Barcelona bioengineering institute is listed with €1.67 million—leaving €42,414 (2.5%) unassigned.",
+    "why_might_that_happen": "The lead scientist started the grant at the Vision Institute in Paris and moved his lab to Barcelona, transferring the remaining budget while the initial Paris host's early share is omitted from the table."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101116227/en",
+      "title": "CORDIS Official Project Fact Sheet — 2P-BRAINSCOPY (101116227)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101116227/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — 2P-BRAINSCOPY (101116227)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://www.institut-vision.org/index.php/en/research-projects/2p-brainscopy",
+      "title": "Institut de la Vision (Paris) — Official 2P-BRAINSCOPY Project Page",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://ibecbarcelona.eu/research-groups/nonlinear-photonics-for-neuroscience/",
+      "title": "IBEC (Barcelona) — Dr. Nicolò Accanto Nonlinear Photonics for Neuroscience Group",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101163311",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:29:41Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2498960.0,
+    "sum_partner_allocations_eur": 2498960.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-ERC grant 101163311 (KnotSeen — Imaging The Topological Defects of Light-Induced Phases in Quantum Materials, coordinated by FUNDACION IMDEA NANOCIENCIA) reproduce an exact arithmetic match: the maximum EU grant ceiling of €2,498,960.00 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€2,498,960.00, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2025-01-01 to 2029-12-31) with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101163311, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier research project investigating imaging The Topological Defects of Light-Induced Phases in Quantum Materials.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €2.50 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101163311/en",
+      "title": "CORDIS Official Project Fact Sheet — KnotSeen (101163311)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

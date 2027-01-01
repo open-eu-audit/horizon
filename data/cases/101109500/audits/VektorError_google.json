@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101109500",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:01Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 195914.88,
+    "sum_partner_allocations_eur": 195914.88,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101109500 (SCIBOS — State functionaries in Byzantium: a social and cultural study (7th-9th c.), coordinated by SORBONNE UNIVERSITE, scheduled 2024-09-01 to 2026-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€195,914.88) and the sum of allocations across all 3 partner row(s) (€195,914.88, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 23 March 2026. The official CORDIS Periodic Report explicitly states that the project ended earlier than initially planned due to the researcher's appointment to a permanent academic position. Crucially, €195,914.88 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (23 March 2026) and qualitative Periodic Report explanation for grant 101109500, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying state functionaries in Byzantium: a social and cultural study (7th-9th c.).",
+    "whats_the_issue": "All 3 partner allocations match the €195,915 EU ceiling to the cent, but the grant was officially terminated early on 23 March 2026.",
+    "why_might_that_happen": "The official EU report states the fellowship ended early because the researcher was appointed to a permanent academic position. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101109500/en",
+      "title": "CORDIS Official Project Fact Sheet — SCIBOS (101109500)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101109500/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — SCIBOS (101109500)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

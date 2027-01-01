@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101063234",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 187624.32,
+    "sum_partner_allocations_eur": 187624.32,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101063234 (FlatHolo — Towards a holographic approach for gravity in asymptotically flat spacetimes, coordinated by UNIVERSITEIT VAN AMSTERDAM, scheduled 2023-09-01 to 2025-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€187,624.32) and the sum of allocations across all 1 partner row(s) (€187,624.32, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 21 March 2024. The official CORDIS Periodic Report explicitly states that the project was terminated after 6 months because the fellow started a permanent position at King's College London in March 2024. Crucially, €187,624.32 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (21 March 2024) and qualitative Periodic Report explanation for grant 101063234, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying towards a holographic approach for gravity in asymptotically flat spacetimes.",
+    "whats_the_issue": "The sole beneficiary matches the €187,624 EU ceiling to the cent, but the grant was officially terminated early on 21 March 2024.",
+    "why_might_that_happen": "The official EU report confirms the fellowship stopped after six months because the researcher took a permanent position at King's College London. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101063234/en",
+      "title": "CORDIS Official Project Fact Sheet — FlatHolo (101063234)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101063234/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — FlatHolo (101063234)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

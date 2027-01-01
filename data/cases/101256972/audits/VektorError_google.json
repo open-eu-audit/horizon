@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101256972",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:48:07Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 69026926.64,
+    "sum_partner_allocations_eur": 69026926.64,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 12,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-JU-IA grant 101256972 (PHARES — Powerplant Hybrid Application for REegional Segment, coordinated by PRATT & WHITNEY CANADA CORP./CIE.) reproduce an exact arithmetic match: the maximum EU grant ceiling of €69,026,926.64 equals the exact sum of net EU allocations across all 12 listed partner row(s) (€69,026,926.64, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2026-01-01 to 2030-12-31) with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101256972, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 12-partner aviation project led by Pratt & Whitney Canada building and testing a hybrid-electric engine system for future low-emission regional airliners.",
+    "whats_the_issue": "No discrepancy: all 12 listed partner allocations match the €69.03 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101256972/en",
+      "title": "CORDIS Official Project Fact Sheet — PHARES (101256972)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101256972/results/en",
+      "title": "CORDIS Official Project Results — PHARES (101256972)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

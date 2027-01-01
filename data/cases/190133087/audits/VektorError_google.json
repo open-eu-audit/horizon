@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "190133087",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1481076.0,
+    "sum_partner_allocations_eur": 1481076.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-EIC-ACC-BF grant 190133087 (PAREMA — PArtial REbreathing for Migraine with Aura, coordinated by REHALER AS, scheduled 2023-11-01 to 2025-10-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€1,481,076.00) and the sum of allocations across all 1 partner row(s) (€1,481,076.00, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 10 January 2025. The official CORDIS Final Report explains that after enrolling 142 patients, the interim clinical trial analysis showed the medical device was not superior to placebo with negligible chance of a positive final outcome, prompting early termination of both the trial and EIC grant (while confirming device safety). Crucially, €1,481,076.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (10 January 2025) and qualitative Periodic Report explanation for grant 190133087, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A deep-tech company innovation project developing PArtial REbreathing for Migraine with Aura.",
+    "whats_the_issue": "The sole beneficiary matches the €1.48 million EU ceiling to the cent, but the grant was officially terminated early on 10 January 2025.",
+    "why_might_that_happen": "The official EU report explains that an interim check of 142 clinical-trial patients showed the medical device did not outperform a placebo, so the study and grant were stopped early. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/190133087/en",
+      "title": "CORDIS Official Project Fact Sheet — PAREMA (190133087)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/190133087/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — PAREMA (190133087)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

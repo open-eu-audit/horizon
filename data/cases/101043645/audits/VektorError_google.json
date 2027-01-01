@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101043645",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1981555.0,
+    "sum_partner_allocations_eur": 1801739.92,
+    "allocation_gap_eur": 179815.08,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for ERC Consolidator Grant 101043645 (TRANSCEND, 2023-03-01 to 2028-02-29) show a maximum EU grant ceiling of €1,981,555.00, while the sole listed host—Johann Wolfgang Goethe-Universität Frankfurt am Main—shows €1,801,739.92, reproducing an exact arithmetic gap of €179,815.08 (9.07%). Public biomedical records (PubMed PMID 36989351 and PMC10058251, alongside CORDIS Results) confirm an ERC host-institution transfer: Principal Investigator Dr. Leo Kurian originally won the ERC Consolidator Grant while at the University of Cologne (Center for Molecular Medicine Cologne / Institute for Neurophysiology) and later relocated his laboratory to Goethe University Frankfurt, transferring the remaining grant ceiling. CORDIS retains the original €1,981,555.00 project ceiling while listing only the receiving university's remaining allocation. Amounts denote maximum ceilings, not final cash spent.",
+    "limitations": "The confidential ERC transfer amendment and exact audited expenditure reimbursed to the University of Cologne prior to the move to Goethe University Frankfurt are not published on CORDIS."
+  },
+  "plain_english": {
+    "what_is_this": "Biomedical research investigating how cells control protein production to decide their identity during early embryo and heart development.",
+    "whats_the_issue": "The maximum EU ceiling is €1.98 million, while Goethe University Frankfurt is listed with €1.80 million—leaving €179,815 (9.1%) unassigned.",
+    "why_might_that_happen": "The lead scientist originally won this grant at the University of Cologne and later moved his lab to Goethe University Frankfurt. The public table shows only the new host's remaining share."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101043645/en",
+      "title": "CORDIS Official Project Fact Sheet — TRANSCEND (101043645)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101043645/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — TRANSCEND (101043645)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10058251/",
+      "title": "PubMed Central PMC10058251 — Leo Kurian laboratory at University of Cologne",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36989351/",
+      "title": "PubMed PMID 36989351 — Kurian group research record prior to Frankfurt transfer",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

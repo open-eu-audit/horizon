@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101113091",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T23:15:23Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 150000.0,
+    "sum_partner_allocations_eur": 150000.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-ERC-POC grant 101113091 (Data4ML — A prototype system for obtaining and managing training data for multilingual learning, coordinated by TECHNISCHE UNIVERSITAET MUENCHEN) reproduce an exact arithmetic match: the maximum EU grant ceiling of €150,000.00 equals the exact sum of net EU allocations across all 2 listed partner row(s) (€150,000.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101113091, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier research project investigating A prototype system for obtaining and managing training data for multilingual learning.",
+    "whats_the_issue": "No discrepancy: all 2 listed partner allocations match the €150,000 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101113091/en",
+      "title": "CORDIS Official Project Fact Sheet — Data4ML (101113091)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101041570",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1619687.0,
+    "sum_partner_allocations_eur": 1371987.86,
+    "allocation_gap_eur": 247699.14,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for ERC Starting Grant 101041570 (DaVinci-Switches, 2022-09-01 to 2027-08-31) report a maximum EU grant ceiling of €1,619,687.00 while the single listed beneficiary—Ruprecht-Karls-Universität Heidelberg—shows an allocation of €1,371,987.86, reproducing an exact arithmetic difference of €247,699.14 (15.29%). Public academic records confirm an ERC host-institution transfer (grant portability): Principal Investigator Prof. Dr. Dominik Niopek was initially awarded the grant while at Technical University of Darmstadt and subsequently relocated his laboratory to Heidelberg University (confirmed via his lab portal and PMC-indexed publications). When an ERC grant transfers between host universities, CORDIS snapshots typically display the original total grant ceiling alongside only the receiving university's remaining share, omitting the former host's earlier allocation row. All amounts reflect maximum grant ceilings rather than final audited cash disbursements.",
+    "limitations": "CORDIS does not publish the confidential ERC transfer amendment annex or audited cost statements detailing exact reimbursements to TU Darmstadt versus remaining disbursements to Heidelberg University."
+  },
+  "plain_english": {
+    "what_is_this": "Biotech research designing custom proteins that can be switched on or off with light or chemicals for future medical and laboratory tools.",
+    "whats_the_issue": "The maximum EU grant ceiling is €1.62 million, while Heidelberg University is listed with €1.37 million—leaving €247,699 unassigned on the public list.",
+    "why_might_that_happen": "The lead scientist originally won the grant at Technical University of Darmstadt and later moved his lab to Heidelberg University. The public table lists only the new university's remaining share."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101041570/en",
+      "title": "CORDIS Official Project Fact Sheet — DaVinci-Switches (101041570)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101041570/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — DaVinci-Switches (101041570)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://niopeklab.de/",
+      "title": "Niopek Lab (Heidelberg University) — Official Research Group Portal",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12865224/",
+      "title": "PubMed Central PMC12865224 — Niopek Lab publication citing Heidelberg University affiliation",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

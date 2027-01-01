@@ -1,0 +1,99 @@
+name: GitHub Issue Auto-Intake (Zero-Git AI Scorecards)
+
+on:
+  issues:
+    types: [opened, edited]
+
+concurrency:
+  group: open-eu-audit-fund-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    if: >-
+      github.event.issue.state == 'open' &&
+      (contains(github.event.issue.labels.*.name, 'ai-audit') ||
+       startsWith(github.event.issue.title, '[AI Audit]'))
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Checkout shared scripts from open-eu-audit Hub
+        uses: actions/checkout@v4
+        with:
+          repository: open-eu-audit/open-eu-audit.github.io
+          ref: main
+          path: _hub
+          fetch-depth: 1
+          sparse-checkout: |
+            scripts
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Save issue body and run Automatic Bouncer intake
+        id: run_intake
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          REPO_PRIVATE: ${{ github.event.repository.private }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPEN_EU_AUDIT_ROOT: ${{ github.workspace }}
+        run: |
+          printf '%s' "$ISSUE_BODY" > /tmp/issue_body.txt
+          MIN_AGE=0
+          if [ "$REPO_PRIVATE" = "false" ]; then
+            MIN_AGE=2
+          fi
+          set +e
+          python3 _hub/scripts/ingest_issue_submission.py \
+            --body-file /tmp/issue_body.txt \
+            --author "$ISSUE_AUTHOR" \
+            --min-account-age "$MIN_AGE" \
+            --report-file /tmp/intake_report.md
+          CODE=$?
+          set -e
+          echo "exit_code=$CODE" >> "$GITHUB_OUTPUT"
+
+      - name: Rebuild consensus, commit accepted scorecards or source-health logs, and push to main
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          EXIT_CODE: ${{ steps.run_intake.outputs.exit_code }}
+          OPEN_EU_AUDIT_ROOT: ${{ github.workspace }}
+        run: |
+          python3 _hub/scripts/build_consensus.py
+          git config user.name "open-eu-audit-bot"
+          git config user.email "bot@open-eu-audit.local"
+          git add -A -- data/cases/ data/site-index.json data/source_health_log.json site/data/overview.json ':(glob)site/data/index-*.json.gz' site/sitemap.xml
+          if ! git diff --cached --quiet; then
+            if [ "$EXIT_CODE" = "0" ] || [ "$EXIT_CODE" = "1" ]; then
+              git commit -m "audit: accept scorecard(s) from @${ISSUE_AUTHOR} (issue #${ISSUE_NUMBER})"
+            else
+              git commit -m "chore: log source loading incident from issue #${ISSUE_NUMBER}"
+            fi
+            git pull --rebase origin main
+            git push origin main
+          fi
+
+      - name: Post Automatic Bouncer report on the Issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          EXIT_CODE: ${{ steps.run_intake.outputs.exit_code }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body-file /tmp/intake_report.md
+          if [ "$EXIT_CODE" = "0" ]; then
+            gh issue close "$ISSUE_NUMBER" --reason completed
+          fi

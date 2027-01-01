@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101154941",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.1"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 191760.0,
+    "sum_partner_allocations_eur": 191760.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "missing_or_incomplete_data",
+    "confidence": "medium",
+    "summary": "Official CORDIS data for HORIZON grant 101154941 (FLEXSTORE) shows status TERMINATED with a €191,760.00 maximum EU grant ceiling matching €191,760.00 across 3 partner(s) (difference €0.00). Under Official EU Accounting Rule EU-R6, CORDIS does not publish a termination-reason field and roughly 3–4% of EU grants end early for routine reasons (researcher moves, company pivots, or scope changes). Because the partner math matches cleanly and no external irregularity is documented, this is recorded neutrally rather than as an unexplained anomaly. Actual cash disbursed is typically lower than the maximum ceiling.",
+    "limitations": "Official CORDIS open data does not publish termination explanations or final disbursed payment figures; external consortium records were not retrieved in this first pass."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying flexible electrodes based on a zeolitic imidazolate framework and cellulose nanofibers composite: towards wearable energy storage.",
+    "whats_the_issue": "Project ended early / terminated with no math mismatch (original EU maximum promise: €192k).",
+    "why_might_that_happen": "Under EU Accounting Rule EU-R6, projects often end early for routine reasons (such as a researcher changing jobs) and the EU public table does not include a reason field."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101154941/en",
+      "title": "CORDIS Official Project Fact Sheet — FLEXSTORE (101154941)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+name: Rebuild Community Notes Consensus & Publish Site
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "data/cases/**"
+      - "data/plain_english_catalog.json"
+      - "data/source_health_log.json"
+      - "site/**"
+  workflow_run:
+    workflows:
+      - "Automatic Bouncer (Validate & Auto-Merge Scorecards)"
+      - "GitHub Issue Auto-Intake (Zero-Git AI Scorecards)"
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: open-eu-audit-fund-writer
+      cancel-in-progress: false
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    outputs:
+      pages_enabled: ${{ steps.check_pages.outputs.enabled }}
+    steps:
+      - name: Checkout latest main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Checkout shared scripts from open-eu-audit Hub
+        uses: actions/checkout@v4
+        with:
+          repository: open-eu-audit/open-eu-audit.github.io
+          ref: main
+          path: _hub
+          fetch-depth: 1
+          sparse-checkout: |
+            scripts
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Recompute tiered Community Notes consensus & gzipped site data
+        env:
+          OPEN_EU_AUDIT_ROOT: ${{ github.workspace }}
+          OPEN_EU_AUDIT_SITE_URL: "https://open-eu-audit.github.io/horizon/"
+        run: python3 _hub/scripts/build_consensus.py
+
+      - name: Commit updated queue & index if changed (with push retry on rapid PR merges)
+        env:
+          OPEN_EU_AUDIT_ROOT: ${{ github.workspace }}
+          OPEN_EU_AUDIT_SITE_URL: "https://open-eu-audit.github.io/horizon/"
+        run: |
+          git config user.name "open-eu-audit-bot"
+          git config user.email "bot@open-eu-audit.local"
+          for attempt in 1 2 3; do
+            git add -A -- data/site-index.json site/data/overview.json ':(glob)site/data/index-*.json.gz' site/sitemap.xml
+            if git diff --cached --quiet; then
+              echo "No consensus changes to commit."
+              break
+            fi
+            git commit -m "chore: rebuild consensus and site index"
+            git pull --rebase origin main || {
+              git rebase --abort || true
+              git fetch origin main
+              git reset --hard origin/main
+              python3 _hub/scripts/build_consensus.py
+              continue
+            }
+            if git push origin main; then
+              break
+            fi
+            echo "Push race on attempt $attempt — refreshing main and rebuilding cleanly..."
+            git fetch origin main
+            git reset --hard origin/main
+            python3 _hub/scripts/build_consensus.py
+          done
+
+      - name: Check whether GitHub Pages is enabled on this repository
+        id: check_pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          HAS_PAGES=$(gh api "repos/${{ github.repository }}" --jq '.has_pages' || echo "false")
+          echo "has_pages=$HAS_PAGES"
+          echo "enabled=$HAS_PAGES" >> "$GITHUB_OUTPUT"
+
+      - name: Upload GitHub Pages artifact (when Pages is enabled)
+        if: steps.check_pages.outputs.enabled == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "site"
+
+  deploy-pages:
+    needs: rebuild
+    if: needs.rebuild.outputs.pages_enabled == 'true'
+    concurrency:
+      group: open-eu-audit-pages-deploy
+      cancel-in-progress: true
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

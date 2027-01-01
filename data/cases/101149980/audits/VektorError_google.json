@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101149980",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 173847.36,
+    "sum_partner_allocations_eur": 123141.88,
+    "allocation_gap_eur": 50705.48,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "grant_amendment_or_unused_ceiling",
+    "confidence": "medium",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Postdoctoral Fellowship 101149980 (SCOUT, 2024-05-01 to 2026-04-30) show a maximum EU grant ceiling of €173,847.36 while the single listed beneficiary—Technische Universität München (TUM)—shows €123,141.88, reproducing an exact allocation gap of €50,705.48 (29.17%, or exactly 7/24 of the 24-month fellowship ceiling). Live CORDIS records mark the project closed with peer-reviewed IEEE publication output by fellow Dr. Federico Masiero, whose public profile documents academic work bridging Scuola Superiore Sant'Anna in Pisa and TUM. Because MSCA fellowships use fixed monthly unit costs, an exact 7/24 residual is consistent with a 7-month host transfer or fellowship duration amendment, but no public EU document confirms the specific amendment terms. Figures reflect maximum ceilings, not audited cash paid.",
+    "limitations": "CORDIS does not publish periodic reporting text, host-transfer amendments, or final person-month settlement statements for grant 101149980 to confirm the exact cause of the 7/24 (€50,705.48) gap."
+  },
+  "plain_english": {
+    "what_is_this": "Wearable robotics research creating a soft magnetic skin sensor that tracks human movement accurately for rehabilitation and assistive devices.",
+    "whats_the_issue": "The maximum EU grant ceiling is €173,847, while Technical University of Munich is listed with €123,142—leaving €50,705 (exactly 7 of 24 months) unassigned.",
+    "why_might_that_happen": "An exact seven-month fraction in a two-year fellowship typically points to a shortened stay or a transfer between universities, but the EU has not published the budget update confirming why."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101149980/en",
+      "title": "CORDIS Official Project Fact Sheet — SCOUT (101149980)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101149980/results/en",
+      "title": "CORDIS Official Project Results — SCOUT (101149980)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://federicomasierophd.com/reserach-activity/",
+      "title": "Dr. Federico Masiero Official Research Page (SCOUT Fellowship)",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

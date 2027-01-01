@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101160061",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T23:15:23Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1499101.38,
+    "sum_partner_allocations_eur": 1499101.38,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 6,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-CSA grant 101160061 (ZAP Cancer — TWINNING FOR EXCELLENCE TO ADVANCE RESEARCH IN THE ACTIVATION OF ANTI-TUMOR IMMUNE RESPONSE AFTER ELECTROCHEMOTHERAPY COMBINED WITH GENE ELETROTRANSFER OF pDNA ENCODING ICIs, coordinated by ONKOLOSKI INSTITUT LJUBLJANA) reproduce an exact arithmetic match: the maximum EU grant ceiling of €1,499,101.38 equals the exact sum of net EU allocations across all 6 listed partner row(s) (€1,499,101.38, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2024-10-01 to 2027-09-30) with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101160061, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 6-partner European research project working on TWINNING FOR EXCELLENCE TO ADVANCE RESEARCH IN THE ACTIVATION OF ANTI-TUMOR IMMUNE RESPONSE AFTER ELECTROCHEMOTHERAPY COMBINED WITH GENE ELETROTRANSFER OF pDNA ENCODING ICIs.",
+    "whats_the_issue": "No discrepancy: all 6 listed partner allocations match the €1.50 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101160061/en",
+      "title": "CORDIS Official Project Fact Sheet — ZAP Cancer (101160061)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

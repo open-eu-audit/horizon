@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "190163360",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:07:04Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2500000.0,
+    "sum_partner_allocations_eur": 2500000.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-EIC-ACC-BF grant 190163360 (Alvus — A complete biomethane set, from agricultural byproducts to energy, a new concept for the exploitation of agricultural residues., coordinated by ALVUS SRL, scheduled 2023-09-01 to 2025-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€2,500,000.00) and the sum of allocations across all 1 partner row(s) (€2,500,000.00, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 29 January 2024. The official CORDIS Periodic Report states that no work was carried out and the beneficiary requested early termination following the acquisition of all shares of Alvus S.r.l. by VORN Bioenergy GmbH (resulting in loss of SME eligibility). Crucially, €2,500,000.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (29 January 2024) and qualitative Periodic Report explanation for grant 190163360, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A deep-tech company innovation project developing A complete biomethane set, from agricultural byproducts to energy, a new concept for the exploitation of agricultural residues.",
+    "whats_the_issue": "The sole beneficiary matches the €2.50 million EU ceiling to the cent, but the grant was officially terminated early on 29 January 2024.",
+    "why_might_that_happen": "The official EU report explains that no work was done because the beneficiary company (Alvus) was acquired by VORN Bioenergy GmbH, ending its small-business eligibility. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/190163360/en",
+      "title": "CORDIS Official Project Fact Sheet — Alvus (190163360)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/190163360/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — Alvus (190163360)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

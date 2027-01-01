@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101086962",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:07:04Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2499364.0,
+    "sum_partner_allocations_eur": 2499364.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-CSA grant 101086962 (ExcellPharmTech — Center of Excellence in Advanced Pharmaceutical Technologies, coordinated by Masarykova univerzita, scheduled 2023-03-01 to 2028-02-29) reproduce an exact arithmetic match between the maximum EU grant ceiling (€2,499,364.00) and the sum of allocations across all 1 partner row(s) (€2,499,364.00, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 12 September 2023. The official CORDIS Periodic Report states that termination resulted from the selected ERA Chair's inability to relocate due to personal obstacles and the impossibility of hiring a replacement under the call conditions. Crucially, €2,499,364.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (12 September 2023) and qualitative Periodic Report explanation for grant 101086962, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European research project focused on center of Excellence in Advanced Pharmaceutical Technologies.",
+    "whats_the_issue": "The sole beneficiary matches the €2.50 million EU ceiling to the cent, but the grant was officially terminated early on 12 September 2023.",
+    "why_might_that_happen": "The official EU report states that the recruited lead chair could not relocate for personal reasons and call rules did not allow hiring a replacement. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101086962/en",
+      "title": "CORDIS Official Project Fact Sheet — ExcellPharmTech (101086962)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101086962/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — ExcellPharmTech (101086962)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

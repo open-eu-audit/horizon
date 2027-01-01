@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101140638",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T20:55:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 20599024.07,
+    "sum_partner_allocations_eur": 20599024.07,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 21,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Clean Aviation Joint Undertaking grant 101140638 (TROPHY — Technological Research On Propulsion by HYdrogen, coordinated by Safran Aircraft Engines) show an exact arithmetic match between the maximum EU grant ceiling (€20,599,024.07) and the sum of net EU allocations across all 21 partner rows (€20,599,024.07, gap €0.00). However, the grant is flagged as TERMINATED: although originally scheduled to run from 2024-01-01 to 2026-12-31, CORDIS records that the project was officially terminated on 8 November 2024. Both the official CORDIS fact sheet and the published CORDIS Periodic Report (2024-01-01 to 2024-12-31) explicitly state the public reason for early closure: TROPHY was created to design a liquid-hydrogen engine fuel system supporting the sister Clean Aviation HYDEA project (grant 101102019). Following a strategic change in the Hydrogen Combustion (H2C) demonstrator roadmap—which reconfigured scope from flight testing to ground wet-rig testing—the consortium concluded that TROPHY's originally envisaged key objectives were no longer relevant and decided to close the grant agreement early. Crucially, €20,599,024.07 represents the original maximum EU grant ceiling, not cash actually disbursed prior to the November 2024 termination.",
+    "limitations": "CORDIS publishes the original €20.60M grant ceiling and the qualitative periodic report summary, but does not disclose the final liquidated EU cash disbursement paid out for work performed during 2024 before termination."
+  },
+  "plain_english": {
+    "what_is_this": "An aerospace partnership led by Safran Aircraft Engines designing hydrogen fuel systems and engine integration parts for future zero-carbon passenger planes.",
+    "whats_the_issue": "The planned partner budgets match the €20.60 million EU ceiling to the cent, but the project was terminated early on 8 November 2024 instead of running until the end of 2026.",
+    "why_might_that_happen": "In the official EU report, the partners explain that the wider European hydrogen-engine test strategy shifted from flight testing to simpler ground rig tests, making the original grant goals no longer relevant."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101140638/en",
+      "title": "CORDIS Official Project Fact Sheet — TROPHY (101140638)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101140638/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — TROPHY (101140638)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101102019",
+      "title": "CORDIS Official Project Fact Sheet — Clean Aviation HYDEA (101102019)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

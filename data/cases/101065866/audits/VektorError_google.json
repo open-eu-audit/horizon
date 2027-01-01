@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101065866",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:22Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 173847.36,
+    "sum_partner_allocations_eur": 173847.36,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101065866 (PlauDe — Judging Plausible Deniability, coordinated by EBERHARD KARLS UNIVERSITAET TUEBINGEN, scheduled 2022-09-01 to 2024-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€173,847.36) and the sum of allocations across all 2 partner row(s) (€173,847.36, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 31 August 2023. The official CORDIS Periodic Report explicitly states that the grant was interrupted prematurely after one year because the fellow secured a permanent position. Crucially, €173,847.36 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (31 August 2023) and qualitative Periodic Report explanation for grant 101065866, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying judging Plausible Deniability.",
+    "whats_the_issue": "All 2 partner allocations match the €173,847 EU ceiling to the cent, but the grant was officially terminated early on 31 August 2023.",
+    "why_might_that_happen": "The official EU report confirms the grant ended after one year because the fellow secured a permanent position. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101065866/en",
+      "title": "CORDIS Official Project Fact Sheet — PlauDe (101065866)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101065866/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — PlauDe (101065866)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

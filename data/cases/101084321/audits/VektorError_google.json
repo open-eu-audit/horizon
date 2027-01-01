@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101084321",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:45:55Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 15455944.89,
+    "sum_partner_allocations_eur": 15455944.89,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 10,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe Innovation Action 101084321 (INFINITE — INnovative oFfshore wInd techNologies In deep waTErs, coordinated by BlueNewables SL, 10 partners including 1 UK Associated Partner GMC Limited at €0.00) reproduce an exact arithmetic match between the maximum EU grant ceiling (€15,455,944.89) and the sum of partner allocations (€15,455,944.89, gap €0.00). The grant is flagged as TERMINATED: live CORDIS records confirm official termination on 21 August 2025 with the operational end date shortened to 31 May 2025 (from a 2022-11-01 start). The published CORDIS Periodic Report explicitly documents the real-world obstacles leading to early closure: the consortium spent extensive effort pursuing two required maritime permits for the planned Portuguese test site at Viana do Castelo while also observing rapid offshore wind industry shifts toward 15–22 MW turbines compared with INFINITE's 4.8 MW demonstrator, prompting an exhaustive search for alternative European deployment sites and detailed cost assessments before termination. The €15.46M figure represents the original maximum EU ceiling, not actual cash paid out prior to termination.",
+    "limitations": "CORDIS publishes the original €15.46M maximum ceiling and qualitative periodic reporting summary, but does not disclose the final liquidated EU cash disbursement settled for engineering and survey work completed through May 2025."
+  },
+  "plain_english": {
+    "what_is_this": "A 10-partner clean-energy project aiming to build and test a 4.8-megawatt deep-water floating offshore wind platform using a concrete tension-leg design and aluminum cable.",
+    "whats_the_issue": "Partner allocations match the €15.46 million EU ceiling to the cent, but the project was terminated early on 21 August 2025 with work ending on 31 May 2025.",
+    "why_might_that_happen": "The official EU report explains that the team faced major permitting obstacles at the planned Portuguese offshore site at Viana do Castelo and rapid market shifts toward much larger 15-to-22-megawatt turbines."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101084321/en",
+      "title": "CORDIS Official Project Fact Sheet — INFINITE (101084321)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101084321/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — INFINITE (101084321)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

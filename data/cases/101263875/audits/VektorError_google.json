@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101263875",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:07:04Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 8256809.81,
+    "sum_partner_allocations_eur": 8256809.81,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 15,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-JU-RIA grant 101263875 (SPESAR — Space-based Presicion & Exact Surveillance with multilAteRation as a Service, coordinated by THALES LAS FRANCE SAS, scheduled 2026-06-01 to 2029-05-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€8,256,809.81) and the sum of allocations across all 15 partner row(s) (€8,256,809.81, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 22 July 2026. The official CORDIS Periodic Report explicitly states that no work was performed because the grant was terminated prior to the project kick-off meeting (KOM). Crucially, €8,256,809.81 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (22 July 2026) and qualitative Periodic Report explanation for grant 101263875, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A 15-partner European research project working on space-based Presicion & Exact Surveillance with multilAteRation as a Service.",
+    "whats_the_issue": "All 15 partner allocations match the €8.26 million EU ceiling to the cent, but the grant was officially terminated early on 22 July 2026.",
+    "why_might_that_happen": "The official EU report states the grant was terminated before the project kick-off meeting and no work was carried out. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101263875/en",
+      "title": "CORDIS Official Project Fact Sheet — SPESAR (101263875)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101263875/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — SPESAR (101263875)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

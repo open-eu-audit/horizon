@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101068449",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:52Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 265647.84,
+    "sum_partner_allocations_eur": 265647.84,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-GF grant 101068449 (TIKKS — Innovative insight into the endogenous kallikrein-kinin system in tissue in health and disease state, coordinated by HEINRICH-HEINE-UNIVERSITAET DUESSELDORF, scheduled 2022-05-01 to 2025-04-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€265,647.84) and the sum of allocations across all 2 partner row(s) (€265,647.84, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 31 December 2022. The official CORDIS Periodic Report explicitly states that the postdoctoral fellowship was terminated early because the fellow was offered a professorship at a German university. Crucially, €265,647.84 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (31 December 2022) and qualitative Periodic Report explanation for grant 101068449, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A global postdoctoral research fellowship studying innovative insight into the endogenous kallikrein-kinin system in tissue in health and disease state.",
+    "whats_the_issue": "All 2 partner allocations match the €265,648 EU ceiling to the cent, but the grant was officially terminated early on 31 December 2022.",
+    "why_might_that_happen": "The official EU report states the fellowship ended early because the researcher was offered a professorship at a German university. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101068449/en",
+      "title": "CORDIS Official Project Fact Sheet — TIKKS (101068449)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101068449/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — TIKKS (101068449)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

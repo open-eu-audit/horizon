@@ -1,0 +1,5 @@
+{
+  "schema_version": "1.0",
+  "description": "Shared log of official EU / external source loading issues encountered by the Automatic Bouncer.",
+  "incidents": []
+}

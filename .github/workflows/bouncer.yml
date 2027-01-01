@@ -1,0 +1,121 @@
+name: Automatic Bouncer (Validate & Auto-Merge Scorecards)
+
+on:
+  pull_request:
+    paths:
+      - "data/cases/*/audits/*.json"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  bouncer:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR branch (sparse + shallow for fast startup)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            site/data/case_shards
+          sparse-checkout-cone-mode: true
+
+      - name: Checkout shared Bouncer scripts from open-eu-audit Hub
+        uses: actions/checkout@v4
+        with:
+          repository: open-eu-audit/open-eu-audit.github.io
+          ref: main
+          path: _hub
+          fetch-depth: 1
+          sparse-checkout: |
+            scripts
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify PR only adds/updates scorecard files under data/cases/*/audits/
+        id: changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          PR_FILES_JSON=$(gh api --paginate --slurp "repos/${{ github.repository }}/pulls/${PR_NUMBER}/files?per_page=100")
+          DELETED=$(printf '%s' "$PR_FILES_JSON" | python3 -c 'import json,sys; pages=json.load(sys.stdin); files=[f for p in pages for f in p]; print("\n".join(f["filename"] for f in files if f.get("status")=="removed"))')
+          if [ -n "$DELETED" ]; then
+            echo "::error::Deleting existing files is not allowed in automated scorecard PRs:"
+            echo "$DELETED"
+            exit 1
+          fi
+
+          CHANGED_FILES=$(printf '%s' "$PR_FILES_JSON" | python3 -c 'import json,sys; pages=json.load(sys.stdin); files=[f for p in pages for f in p]; print("\n".join(f["filename"] for f in files if f.get("status")!="removed"))')
+          echo "Changed files:"
+          echo "$CHANGED_FILES"
+          SCORE_FILES=()
+          NON_SCORECARD=0
+          while IFS= read -r file; do
+            [ -z "$file" ] && continue
+            if [[ "$file" =~ ^data/cases/[A-Za-z0-9_-]+/audits/[A-Za-z0-9._-]+\.json$ ]]; then
+              SCORE_FILES+=("$file")
+            else
+              echo "::error::Non-scorecard file modified in scorecard PR: $file"
+              NON_SCORECARD=1
+            fi
+          done <<< "$CHANGED_FILES"
+          if [ "$NON_SCORECARD" -ne 0 ] || [ "${#SCORE_FILES[@]}" -eq 0 ]; then
+            echo "Scorecard auto-merge PRs must ONLY add/update valid files in data/cases/<grant-id>/audits/*.json."
+            exit 1
+          fi
+          printf '%s\n' "${SCORE_FILES[@]}" > /tmp/scorecard_files.txt
+          mapfile -t CASE_DIRS < <(awk -F/ '{print $1"/"$2"/"$3}' /tmp/scorecard_files.txt | sort -u)
+          echo "Checking out ${#CASE_DIRS[@]} touched grant folder(s) via sparse-checkout..."
+          git sparse-checkout add "${CASE_DIRS[@]}"
+
+      - name: Run shared Automatic Bouncer checks
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          REPO_PRIVATE: ${{ github.event.repository.private }}
+          OPEN_EU_AUDIT_ROOT: ${{ github.workspace }}
+        run: |
+          MIN_AGE=0
+          if [ "$REPO_PRIVATE" = "false" ]; then
+            MIN_AGE=2
+          fi
+          mapfile -t FILES < /tmp/scorecard_files.txt
+          python3 _hub/scripts/validate_scorecard.py \
+            --pr-author "$PR_AUTHOR" \
+            --min-account-age "$MIN_AGE" \
+            "${FILES[@]}"
+
+      - name: Auto-merge clean scorecard PR (with retry on concurrent merges)
+        if: success() && github.event.pull_request.draft == false
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            STATE=$(gh pr view "$PR_NUMBER" --json state --jq .state 2>/dev/null || echo "")
+            if [ "$STATE" = "MERGED" ]; then
+              echo "PR #$PR_NUMBER is already merged."
+              exit 0
+            fi
+            if gh pr merge "$PR_NUMBER" --squash; then
+              echo "PR #$PR_NUMBER merged cleanly on attempt $attempt."
+              if [ "$HEAD_REPO" = "${{ github.repository }}" ] && [ -n "$HEAD_REF" ] && [ "$HEAD_REF" != "main" ]; then
+                gh api -X DELETE "repos/${{ github.repository }}/git/refs/heads/${HEAD_REF}" >/dev/null 2>&1 || true
+              fi
+              exit 0
+            fi
+            if [ "$attempt" -lt 6 ]; then
+              SLEEP_SECS=$((attempt * 3 + (RANDOM % 3)))
+              echo "Merge attempt $attempt did not complete yet (likely concurrent merge on main); retrying in ${SLEEP_SECS}s..."
+              sleep "$SLEEP_SECS"
+            fi
+          done
+          gh pr merge "$PR_NUMBER" --squash --auto || echo "Auto-merge skipped (check repo merge/branch-protection settings)."

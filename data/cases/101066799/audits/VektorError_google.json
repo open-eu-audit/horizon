@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101066799",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 181152.96,
+    "sum_partner_allocations_eur": 181152.96,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101066799 (PEZ — Primordial Germ Cells Environmentally-driven fate in Zebrafish, coordinated by AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS, scheduled 2023-09-01 to 2025-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€181,152.96) and the sum of allocations across all 1 partner row(s) (€181,152.96, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 15 May 2025. The official CORDIS Periodic Report explicitly states that the action terminated 10.5 months before its official end date due to parental leave and a tenured appointment at ICM-CSIC. Crucially, €181,152.96 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (15 May 2025) and qualitative Periodic Report explanation for grant 101066799, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying primordial Germ Cells Environmentally-driven fate in Zebrafish.",
+    "whats_the_issue": "The sole beneficiary matches the €181,153 EU ceiling to the cent, but the grant was officially terminated early on 15 May 2025.",
+    "why_might_that_happen": "The official EU report explains the project ended early due to parental leave and the researcher's tenured appointment at Spain's marine sciences institute. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101066799/en",
+      "title": "CORDIS Official Project Fact Sheet — PEZ (101066799)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101066799/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — PEZ (101066799)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

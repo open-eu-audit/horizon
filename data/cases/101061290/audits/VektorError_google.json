@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101061290",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 191760.0,
+    "sum_partner_allocations_eur": 191760.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101061290 (COLCAT — The Making and Unmaking of a Colonial Cattle Frontier. Capitalism, Science and Empire in Madagascar, 1870s-1970s, coordinated by UNIVERSITEIT GENT, scheduled 2023-01-01 to 2024-12-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€191,760.00) and the sum of allocations across all 1 partner row(s) (€191,760.00, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 31 May 2023. The official CORDIS Periodic Report explicitly states that the fellow stopped the two-year MSCA project early after winning an ERC Starting Grant and being appointed Associate Professor at Ghent University. Crucially, €191,760.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (31 May 2023) and qualitative Periodic Report explanation for grant 101061290, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying the Making and Unmaking of a Colonial Cattle Frontier. Capitalism, Science and Empire in Madagascar, 1870s-1970s.",
+    "whats_the_issue": "The sole beneficiary matches the €191,760 EU ceiling to the cent, but the grant was officially terminated early on 31 May 2023.",
+    "why_might_that_happen": "The official EU report explains the fellow stopped the project early after winning a larger European grant and becoming an Associate Professor at Ghent University. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101061290/en",
+      "title": "CORDIS Official Project Fact Sheet — COLCAT (101061290)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101061290/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — COLCAT (101061290)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

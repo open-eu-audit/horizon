@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101109605",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 165312.96,
+    "sum_partner_allocations_eur": 82656.48,
+    "allocation_gap_eur": 82656.48,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Postdoctoral Fellowship 101109605 (R3NUrb, 2023-10-01 to 2025-11-30) show a maximum EU grant ceiling of €165,312.96, while the single listed beneficiary—Barcelona Supercomputing Center (BSC)—shows €82,656.48, reproducing an exact 50.00% arithmetic gap of €82,656.48 (exactly 12 of 24 monthly unit-cost installments). Live CORDIS reporting confirms the project is closed with full Periodic Reporting completed. Primary institutional records from the Catalan Institute of Classical Archaeology (ICAC) confirm that fellow Andrew McLean initially held grant 101109605 at ICAC before transferring host institution mid-fellowship to Barcelona Supercomputing Center, cleanly explaining the exact 50/50 split between the unlisted initial host (ICAC) and the receiving host (BSC). Amounts represent maximum ceilings, not final cash disbursements.",
+    "limitations": "CORDIS does not publish the formal MSCA host-transfer amendment annex or final audited cash settlements for ICAC and Barcelona Supercomputing Center."
+  },
+  "plain_english": {
+    "what_is_this": "History and computer-mapping fellowship reconstructing the ancient Roman road and sea network to study how transport shaped cities across Europe.",
+    "whats_the_issue": "The EU grant ceiling is €165,313, while Barcelona Supercomputing Center is listed with exactly half (€82,656)—leaving the other €82,656 (50%) unassigned.",
+    "why_might_that_happen": "The fellow began the two-year fellowship at the Catalan Institute of Classical Archaeology and transferred halfway through to Barcelona Supercomputing Center, so only the second host's half appears on the public list."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101109605/en",
+      "title": "CORDIS Official Project Fact Sheet — R3NUrb (101109605)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101109605/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — R3NUrb (101109605)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://icac.cat/recerca/projectes-de-recerca/projecte/r3nurb-reconstructing-roman-road-network-for-the-understanding-of-urban-development-horizon-msca-2022-pf-01-01-101109605/",
+      "title": "ICAC Official Project Page — R3NUrb (101109605) initial host institution record",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

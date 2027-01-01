@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101117370",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1498694.0,
+    "sum_partner_allocations_eur": 1498694.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-ERC grant 101117370 (UHealth — Trade Unions and Workers’ Health, coordinated by UNIVERSITE LIBRE DE BRUXELLES, scheduled 2024-01-01 to 2028-12-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€1,498,694.00) and the sum of allocations across all 1 partner row(s) (€1,498,694.00, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 10 February 2025. The official CORDIS Periodic Report explicitly states that the ERC grant was terminated and transferred to the UK via the UKRI Horizon Europe Guarantee scheme because the UK was not participating in ERC programmes at award time. Crucially, €1,498,694.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (10 February 2025) and qualitative Periodic Report explanation for grant 101117370, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier research project investigating trade Unions and Workers’ Health.",
+    "whats_the_issue": "The sole beneficiary matches the €1.50 million EU ceiling to the cent, but the grant was officially terminated early on 10 February 2025.",
+    "why_might_that_happen": "The official EU report explains the grant was closed and transferred to the UK's national research guarantee scheme because the UK was not participating in the EU programme when awarded. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101117370/en",
+      "title": "CORDIS Official Project Fact Sheet — UHealth (101117370)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101117370/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — UHealth (101117370)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101058391",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2000000.0,
+    "sum_partner_allocations_eur": 1784062.62,
+    "allocation_gap_eur": 215937.38,
+    "partner_row_count": 6,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "grant_amendment_or_unused_ceiling",
+    "confidence": "medium",
+    "summary": "Official EU CORDIS records for Horizon Europe Coordination and Support Action 101058391 (HSbooster.eu, coordinated by COMMPLA SRL, 2022-04-01 to 2025-03-31) show a maximum EU grant ceiling of €2,000,000.00, whereas the 6 listed partner rows sum to €1,784,062.62, reproducing an exact allocation gap of €215,937.38 (10.80%). Live CORDIS reporting confirms the project is now closed after completing its 36-month term with Periodic Reporting and 13 public deliverables published, and the official HSbooster.eu site confirms normal delivery of the European Standardisation Booster across hundreds of EU projects. A 10.80% difference between the headline €2.00M ceiling and listed partner allocations is consistent with a grant amendment, unallocated expert-support/subgranting ceiling, or an omitted former partner row, but public CORDIS tables do not disclose which mechanism accounts for the exact €215,937.38. The €2.00M figure is a maximum ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS does not publish Grant Agreement Annex 2 budget revisions, final audited payment settlements, or any amendment history explaining the €215,937.38 difference between the €2.00M ceiling and the 6 listed partner totals."
+  },
+  "plain_english": {
+    "what_is_this": "A European support service that paired standardization experts with EU-funded research teams to help turn project results into official technical standards.",
+    "whats_the_issue": "The maximum EU grant ceiling is €2.00 million, but the six listed partner budgets add up to €1.78 million—leaving €215,937 (10.8%) unassigned.",
+    "why_might_that_happen": "The project completed its three-year run normally. The unassigned amount likely reflects an unused ceiling, a budget update, or expert-support funds not shown on individual partner rows, as final payment records are not public."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101058391/en",
+      "title": "CORDIS Official Project Fact Sheet — HSbooster.eu (101058391)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101058391/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — HSbooster.eu (101058391)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://hsbooster.eu/",
+      "title": "HSbooster.eu Official Project Portal",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101109501",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:17:01Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 206641.2,
+    "sum_partner_allocations_eur": 206641.2,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101109501 (VolcanAI — Volcan Activity monItoring by light cycled dynamic opeRation of metal oxide gas sensors, coordinated by UNIVERSITAT DE BARCELONA, scheduled 2023-11-01 to 2026-04-30) reproduce an exact arithmetic match between the maximum EU grant ceiling (€206,641.20) and the sum of allocations across all 2 partner row(s) (€206,641.20, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 14 March 2025. The official CORDIS Periodic Report explicitly states that the fellow completed just over one year of the fellowship before ending early after obtaining an Associate Professor position. Crucially, €206,641.20 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (14 March 2025) and qualitative Periodic Report explanation for grant 101109501, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying volcan Activity monItoring by light cycled dynamic opeRation of metal oxide gas sensors.",
+    "whats_the_issue": "All 2 partner allocations match the €206,641 EU ceiling to the cent, but the grant was officially terminated early on 14 March 2025.",
+    "why_might_that_happen": "The official EU report explains the fellowship ended early after about a year because the researcher secured an Associate Professor position. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101109501/en",
+      "title": "CORDIS Official Project Fact Sheet — VolcanAI (101109501)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101109501/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — VolcanAI (101109501)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

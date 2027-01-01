@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101103924",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:18:49Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 11998600.0,
+    "sum_partner_allocations_eur": 11998600.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 38,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-IA grant 101103924 (REALLOCATE — Rethinking the dEsign of streets And pubLic spaces to Leverage the mOdal shift to Climate-friendly Active Transport Everywhere, coordinated by UNIVERSITY COLLEGE DUBLIN, NATIONAL UNIVERSITY OF IRELAND, DUBLIN) reproduce an exact arithmetic match: the maximum EU grant ceiling of €11,998,600.00 equals the exact sum of net EU allocations across all 38 listed partner row(s) (€11,998,600.00, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2023-05-01 to 2027-04-30) with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101103924, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 38-partner European research project working on rethinking the dEsign of streets And pubLic spaces to Leverage the mOdal shift to Climate-friendly Active Transport Everywhere.",
+    "whats_the_issue": "No discrepancy: all 38 listed partner allocations match the €12.00 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101103924/en",
+      "title": "CORDIS Official Project Fact Sheet — REALLOCATE (101103924)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

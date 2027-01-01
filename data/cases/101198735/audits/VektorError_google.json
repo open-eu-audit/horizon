@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101198735",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.1"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 333129.36,
+    "sum_partner_allocations_eur": 333129.36,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Verified official HORIZON record 101198735 (SCITIZEN): €333,129.36 maximum EU commitment matches €333,129.36 across 3 listed partner row(s) (difference €0.00). Reconciled under EU-R5 (portable grant transfer, associated partner outgoing cost, or official ecContribution match). Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
+  },
+  "plain_english": {
+    "what_is_this": "A science-policy fellowship studying how citizen-science projects engage the public in research and turn community knowledge into better policy.",
+    "whats_the_issue": "All €333k matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101198735/en",
+      "title": "CORDIS Official Project Fact Sheet — SCITIZEN (101198735)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101198735/results/en",
+      "title": "CORDIS Official Project Results — SCITIZEN (101198735)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

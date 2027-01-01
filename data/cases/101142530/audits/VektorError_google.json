@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101142530",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:09:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1152586.25,
+    "sum_partner_allocations_eur": 1152586.25,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-ERC grant 101142530 (SInfoNiA — Strategic Information: New Directions and Applications, coordinated by CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS, scheduled 2024-09-01 to 2029-08-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€1,152,586.25) and the sum of allocations across all 2 partner row(s) (€1,152,586.25, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 8 April 2025. The official CORDIS Periodic Report explicitly states that post-Brexit administrative difficulties prevented EU-funded execution, leading to termination on 1 September 2024 and continuation under the UK funding agency UKRI. Crucially, €1,152,586.25 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (8 April 2025) and qualitative Periodic Report explanation for grant 101142530, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier research project investigating strategic Information: New Directions and Applications.",
+    "whats_the_issue": "All 2 partner allocations match the €1.15 million EU ceiling to the cent, but the grant was officially terminated early on 8 April 2025.",
+    "why_might_that_happen": "The official EU report explains that post-Brexit administrative hurdles prevented running the grant under EU funding, so it was closed and continued under UK national funding. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101142530/en",
+      "title": "CORDIS Official Project Fact Sheet — SInfoNiA (101142530)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101142530/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — SInfoNiA (101142530)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

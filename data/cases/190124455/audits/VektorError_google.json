@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "190124455",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:07:04Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2500000.0,
+    "sum_partner_allocations_eur": 2500000.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "terminated_with_public_reason",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-EIC-ACC-BF grant 190124455 (OVAL — The OVAL study for VB-111 treatment of platinum-resistant ovarian cancer, coordinated by VASCULAR BIOGENICS LTD, scheduled 2022-04-01 to 2024-03-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€2,500,000.00) and the sum of allocations across all 1 partner row(s) (€2,500,000.00, gap €0.00). Live CORDIS verification confirms the project was officially terminated on 8 December 2022. The official CORDIS Periodic Report explains that in July 2022 the independent Data Safety Monitoring Committee (iDSMC) reported negative unblinded Phase 3 trial results (primary progression-free and overall survival endpoints were not met), leading to early clinical trial and grant termination. Crucially, €2,500,000.00 reflects the original maximum EU grant ceiling, not confirmed cash disbursed prior to termination.",
+    "limitations": "While CORDIS publishes the termination date (8 December 2022) and qualitative Periodic Report explanation for grant 190124455, it does not disclose the final audited EU cash disbursement settled prior to closure."
+  },
+  "plain_english": {
+    "what_is_this": "A deep-tech company innovation project developing the OVAL study for VB-111 treatment of platinum-resistant ovarian cancer.",
+    "whats_the_issue": "The sole beneficiary matches the €2.50 million EU ceiling to the cent, but the grant was officially terminated early on 8 December 2022.",
+    "why_might_that_happen": "The official EU report explains that an independent safety board stopped the Phase 3 ovarian-cancer clinical trial early after interim results showed it did not meet its primary medical goals. The listed EU figure is a maximum ceiling, not confirmed cash paid out."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/190124455/en",
+      "title": "CORDIS Official Project Fact Sheet — OVAL (190124455)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/190124455/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — OVAL (190124455)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

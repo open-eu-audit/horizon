@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101146991",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T23:15:23Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 195914.88,
+    "sum_partner_allocations_eur": 195914.88,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-PF-EF grant 101146991 (PorphIRON — Design, synthesis and optimization of Fe(III) based porphyrins for use as next-generation MRI probes, coordinated by CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS) reproduce an exact arithmetic match: the maximum EU grant ceiling of €195,914.88 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€195,914.88, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2025-09-01 to 2027-08-31) with no termination flag. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101146991, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A European postdoctoral research fellowship studying design, synthesis and optimization of Fe based porphyrins for use as next-generation MRI probes.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €195,915 maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101146991/en",
+      "title": "CORDIS Official Project Fact Sheet — PorphIRON (101146991)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

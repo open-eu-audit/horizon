@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101052200",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T20:55:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 549442000.0,
+    "sum_partner_allocations_eur": 548197398.76,
+    "allocation_gap_eur": 1244601.24,
+    "partner_row_count": 194,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "grant_amendment_or_unused_ceiling",
+    "confidence": "medium",
+    "summary": "Official EU CORDIS records for Euratom Co-Fund grant 101052200 (EUROfusion, coordinated by Max-Planck-Gesellschaft zur Förderung der Wissenschaften e.V., 2021-01-01 to 2025-12-31) show a total project cost of €1,000,990,681.70 and a maximum EU/Euratom grant ceiling of €549,442,000.00. Summing net_ec_contribution_eur across all 194 listed partner rows reproduces €548,197,398.76, leaving an unassigned arithmetic difference of €1,244,601.24 (0.23% of the ceiling). Live CORDIS reporting confirms the project reached its scheduled end date on 31 December 2025 and is now marked closed with Period 5 reporting published. The 194-row partner table includes 3 Associated Partners listed at €0 EU contribution (UKAEA in the UK, EPFL in Switzerland, and UiT in Norway, which participate under national funding rather than direct Euratom payouts), numerous affiliated third parties whose gross ec_contribution overlaps with parent beneficiaries, and 1 ended third-party entry (Universidad Pontificia Comillas, Spain, end_of_participation=true at €0). In a five-year, 194-entity co-funded research programme undergoing periodic consortium reallocations, a 0.23% residual between the headline grant ceiling and listed net partner rows commonly reflects grant amendments, an exited participant's prior share, or unused ceiling rather than missing funds. Crucially, €549.44M is the maximum grant ceiling, not confirmed final cash disbursed.",
+    "limitations": "CORDIS does not publish individual grant agreement amendment histories, prior budget rows for exited third parties, or final audited payment settlements across the 194 beneficiaries needed to reconcile the exact €1,244,601.24 (0.23%) residual."
+  },
+  "plain_english": {
+    "what_is_this": "Europe's joint nuclear fusion research programme uniting 194 laboratories and universities to prepare for future fusion power plants that generate clean electricity.",
+    "whats_the_issue": "The maximum EU ceiling is €549.44 million, while the 194 listed partner allocations sum to €548.20 million—leaving €1.24 million (0.23%) unassigned on the public table.",
+    "why_might_that_happen": "In a five-year, 194-partner programme with nationally funded UK, Swiss, and Norwegian partners and one exited university, a small 0.23% residual commonly reflects budget amendments or unused ceiling. Final payment accounts are not public."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101052200/en",
+      "title": "CORDIS Official Project Fact Sheet — EUROfusion (101052200)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101052200/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — EUROfusion (101052200)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101069740",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:45:55Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 13986960.0,
+    "sum_partner_allocations_eur": 13986960.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 16,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe Innovation Action 101069740 (DECAGONE, 16 partners including 1 Swiss Associated Partner HES-SO at €0.00, planned 2022-06-01 to 2026-05-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€13,986,960.00) and the sum of partner allocations (€13,986,960.00, gap €0.00). However, the project is flagged as TERMINATED: live CORDIS records confirm official termination on 8 May 2025 after 26 months of research and design activities prior to reaching the industrial demonstration phase. Public corporate insolvency records confirm the direct cause: project coordinator and technology lead ENERTIME SA (France, allocated €7,332,979.50—52.43% of the entire EU grant ceiling) was placed in court-supervised receivership by the Commercial Court of Nanterre on 10 July 2024 and subsequently placed into judicial liquidation on 9 October 2024 when no takeover bid emerged. The €13.99M figure reflects the original maximum EU ceiling, not actual cash disbursed prior to Enertime's liquidation and grant termination.",
+    "limitations": "CORDIS publishes the original €13.99M ceiling and periodic report summary for months 1–26, but does not disclose actual EU cash disbursed to Enertime SA or the remaining 15 partners prior to termination."
+  },
+  "plain_english": {
+    "what_is_this": "A 16-partner industrial energy project building waste-heat recovery turbines to turn leftover factory heat into carbon-free electricity.",
+    "whats_the_issue": "Partner allocations match the €13.99 million EU ceiling exactly, but the grant was terminated early on 8 May 2025 before reaching the full factory demonstration stage.",
+    "why_might_that_happen": "The project's lead company and coordinator (France's Enertime, slated for €7.33 million or 52% of the ceiling) entered receivership in July 2024 and was placed into court-ordered liquidation in October 2024."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101069740/en",
+      "title": "CORDIS Official Project Fact Sheet — DECAGONE (101069740)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101069740/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — DECAGONE (101069740)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101069740/results/en",
+      "title": "CORDIS Official Project Results — DECAGONE (101069740)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

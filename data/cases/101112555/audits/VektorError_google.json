@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101112555",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:47:06Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 13909015.08,
+    "sum_partner_allocations_eur": 13909015.08,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 17,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe Circular Bio-based Europe Joint Undertaking grant 101112555 (SYLPLANT — Alternative sources for high added value food and/or feed ingredients, coordinated by Bioeconomy for Change, 17 partners, planned 2023-06-01 to 2026-05-31) reproduce an exact arithmetic match between the maximum EU grant ceiling (€13,909,015.08) and the sum of partner allocations (€13,909,015.08, gap €0.00). However, the grant is flagged as TERMINATED: live CORDIS records confirm official termination on 4 March 2026. French insolvency and BODACC legal notices (Actify judicial takeover notice and LegalOne BODACC notice A202600653335) document the direct real-world cause: dominant industrial beneficiary ARBIOM (France)—allocated €11,056,446.28, or 79.49% of the entire €13.91M EU grant ceiling—entered court-supervised insolvency proceedings in France with a takeover-bid deadline of 2 March 2026 (two days before SYLPLANT's official 4 March 2026 termination), followed by judicial liquidation ordered by the Paris Business Court in March 2026 (published in BODACC on 3 April 2026). Crucially, €13.91M represents the original maximum grant ceiling, not confirmed cash disbursed before termination.",
+    "limitations": "CORDIS publishes the original €13.91M maximum ceiling and termination date (4 March 2026) but does not disclose final audited EU disbursements paid to Arbiom or the other 16 consortium partners prior to liquidation and termination."
+  },
+  "plain_english": {
+    "what_is_this": "A 17-partner European biotech project scaling up wood-to-protein yeast fermentation to produce sustainable food and animal-feed ingredients.",
+    "whats_the_issue": "Partner allocations match the €13.91 million EU ceiling exactly, but the grant was officially terminated early on 4 March 2026.",
+    "why_might_that_happen": "The main industrial partner (France's Arbiom, slated for €11.06 million or 79.5% of the ceiling) entered court-supervised insolvency with a 2 March 2026 buyer deadline and was placed into judicial liquidation later that month."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101112555/en",
+      "title": "CORDIS Official Project Fact Sheet — SYLPLANT (101112555)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://actify.fr/entreprises-liquidation-judiciaire/arbiom-recherche-de-repreneurs-en-plan-de-cession/",
+      "title": "Actify Official Judicial Administrator Notice — Arbiom Court-Supervised Sale Process",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://legalone.fr/annonces-legales/avis/A202600653335",
+      "title": "French BODACC Legal Notice (A202600653335) — Arbiom Judicial Liquidation",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101086379",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:48:13Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 51800015.9,
+    "sum_partner_allocations_eur": 51800015.9,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 88,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-COFUND grant 101086379 (SBEP — A climate neutral, sustainable and productive blue economy Partnership, coordinated by MINISTERO DELL'UNIVERSITA E DELLA RICERCA) reproduce an exact arithmetic match: the maximum EU grant ceiling of €51,800,015.90 equals the exact sum of net EU allocations across all 88 listed partner row(s) (€51,800,015.90, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2022-09-01 to 2031-08-31) with no termination flag. The partner table includes 5 Associated Partner row(s) at €0 EU contribution (typically nationally or self-funded) and 9 ended participation entry/entries, with all remaining partner allocations reconciling exactly to the headline ceiling. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101086379, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "An 88-partner European partnership led by Italy's research ministry funding ocean science, clean maritime industries, and sustainable coastal economies.",
+    "whats_the_issue": "No discrepancy: all 88 listed partner allocations match the €51.80 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. It includes 5 nationally or self-funded partner(s) listed at €0 EU funding. 9 partner row(s) ended participation without creating an arithmetic gap. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101086379/en",
+      "title": "CORDIS Official Project Fact Sheet — SBEP (101086379)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101086379/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — SBEP (101086379)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101086379/results/en",
+      "title": "CORDIS Official Project Results — SBEP (101086379)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

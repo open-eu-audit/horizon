@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101084323",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T20:55:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 15483361.26,
+    "sum_partner_allocations_eur": 15483361.26,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 17,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "medium",
+    "summary": "Official EU CORDIS records for Horizon Europe grant 101084323 (BLOW — Black sea fLoating Offshore Wind, coordinated by Fundacio Institut de Recerca en Energia de Catalunya) reproduce an exact arithmetic match between the maximum EU grant ceiling (€15,483,361.26) and the sum of allocations across all 17 partner rows (€15,483,361.26, gap €0.00), including 3 UK associated partners at €0 EU contribution (with Brunel University London marked end_of_participation=true). The project is flagged as TERMINATED: CORDIS records an official termination date of 10 July 2025 with the operational end date shortened to 30 April 2025 (from a 2023-01-01 start). Public court and energy-press records document acute insolvency affecting the consortium's dominant industrial beneficiary: GSP Offshore SRL (Romania), allocated €8,798,198.50 (56.82% of the entire EU grant ceiling) to manufacture and deploy the offshore unit, was placed into general insolvency proceedings by the Constanța Tribunal on 8 July 2025—just two days before the official CORDIS termination date—with preliminary creditor claims later reported above 4.8 billion RON. Separately, the second-largest beneficiary, floating turbine designer EOLINK (France, allocated €2,579,871.88, or 16.66% of the ceiling), subsequently entered judicial receivership in October 2026. The €15.48M figure reflects the original maximum EU ceiling, not actual cash disbursed before termination.",
+    "limitations": "CORDIS has not published the formal legal termination notice or final financial settlement for grant 101084323, so actual EU payments disbursed before termination and any secondary technical, permitting, or Black Sea regional factors alongside GSP Offshore SRL's insolvency cannot be verified from public records alone."
+  },
+  "plain_english": {
+    "what_is_this": "A 17-partner clean-energy project planning to build and test a 5-megawatt floating offshore wind turbine in the Black Sea.",
+    "whats_the_issue": "Partner allocations match the €15.48 million EU ceiling exactly, but the grant was terminated early on 10 July 2025 with its project end date shortened to 30 April 2025.",
+    "why_might_that_happen": "The largest partner (Romania's GSP Offshore, slated for €8.80 million or 57% of the ceiling) entered court-ordered insolvency on 8 July 2025, two days before termination. The EU has not published the formal legal termination notice."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101084323/en",
+      "title": "CORDIS Official Project Fact Sheet — BLOW (101084323)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://www.ceps.eu/ceps-projects/black-sea-floating-offshore-wind-blow/",
+      "title": "CEPS Partner Project Page — Black sea fLoating Offshore Wind (BLOW)",
+      "source_type": "official_external_record",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://focuspress.ro/lovitura-dura-pentru-milionarul-gabriel-comanescu-gsp-offshore-a-intrat-in-insolventa/",
+      "title": "FocusPress (8 July 2025) — Constanța Tribunal opens insolvency proceedings for GSP Offshore SRL",
+      "source_type": "news_or_third_party",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://www.profit.ro/povesti-cu-profit/energie/insolventa-gsp-offshore-datorii-totale-admise-de-peste-4-8-miliarde-lei-in-tabelul-preliminar-din-care-43-catre-exim-banca-romaneasca-controlata-de-statul-roman-22223529",
+      "title": "Profit.ro — GSP Offshore insolvency preliminary claims table exceeding 4.8 billion RON",
+      "source_type": "news_or_third_party",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://www.revolution-energetique.com/actus/en-difficulte-le-concepteur-de-cette-eolienne-flottante-cherche-un-repreneur/",
+      "title": "Révolution Énergétique (13 October 2026) — Floating wind designer Eolink placed in judicial receivership",
+      "source_type": "news_or_third_party",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

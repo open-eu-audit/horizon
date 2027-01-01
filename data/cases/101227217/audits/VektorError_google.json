@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101227217",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T22:29:41Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3599188.92,
+    "sum_partner_allocations_eur": 3599188.92,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 25,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon Europe HORIZON-TMA-MSCA-DN grant 101227217 (PRIMER — Enhancing Climate-Resilient Crops by Innovative Priming Strategies, coordinated by JOHANN WOLFGANG GOETHE-UNIVERSITAET FRANKFURT AM MAIN) reproduce an exact arithmetic match: the maximum EU grant ceiling of €3,599,188.92 equals the exact sum of net EU allocations across all 25 listed partner row(s) (€3,599,188.92, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2025-10-01 to 2029-09-30) with no termination flag. The partner table includes 15 Associated Partner row(s) at €0 EU contribution (typically nationally or self-funded), with all remaining partner allocations reconciling exactly to the headline ceiling. As a clean-control verification, this confirms the published partner table reconciles to the cent; headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for grant 101227217, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 25-partner European research training network studying enhancing Climate-Resilient Crops by Innovative Priming Strategies.",
+    "whats_the_issue": "No discrepancy: all 25 listed partner allocations match the €3.60 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. It includes 15 nationally or self-funded partner(s) listed at €0 EU funding. Ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101227217/en",
+      "title": "CORDIS Official Project Fact Sheet — PRIMER (101227217)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}

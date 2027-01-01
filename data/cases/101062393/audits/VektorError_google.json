@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101062393",
+  "programme": "HORIZON",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-29T21:22:00Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 165312.96,
+    "sum_partner_allocations_eur": 117096.68,
+    "allocation_gap_eur": 48216.28,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "grant_amendment_or_unused_ceiling",
+    "confidence": "medium",
+    "summary": "Official EU CORDIS records for Marie Skłodowska-Curie Postdoctoral Fellowship 101062393 (ELECTRO-ASYMMETRIC, 2022-08-01 to 2024-07-31, status CLOSED) report a maximum EU grant ceiling of €165,312.96, while the 2 listed entries—Alma Mater Studiorum Università di Bologna (€117,096.68) and Associated Partner Janssen Cilag SA (€0.00)—sum to €117,096.68, reproducing an exact arithmetic gap of €48,216.28 (29.17%, or exactly 7/24 of the 24-month fellowship ceiling). Live CORDIS reporting confirms the project closed normally with its Periodic Report published. While an exact 7/24 unit-cost fraction strongly suggests a 7-month duration adjustment, fellowship suspension, or host-change amendment, CORDIS does not disclose the underlying amendment record. Headline ceilings do not represent verified final cash disbursed.",
+    "limitations": "CORDIS does not disclose MSCA amendment annexes, person-month attendance logs, or final financial statements for Università di Bologna needed to verify the exact €48,216.28 (7/24) reduction."
+  },
+  "plain_english": {
+    "what_is_this": "Chemistry fellowship using electricity to build complex natural-like molecules more cleanly for future drug discovery.",
+    "whats_the_issue": "The EU grant ceiling is €165,313, while the University of Bologna is listed with €117,097—leaving €48,216 (exactly 7 of 24 months) unassigned.",
+    "why_might_that_happen": "The project closed normally with its official report filed. An exact seven-month difference in a two-year fellowship usually means a shortened stay or budget update, though the exact amendment document is not public."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101062393/en",
+      "title": "CORDIS Official Project Fact Sheet — ELECTRO-ASYMMETRIC (101062393)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101062393/reporting/en",
+      "title": "CORDIS Official Periodic Reporting — ELECTRO-ASYMMETRIC (101062393)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-29"
+    }
+  ]
+}
